@@ -1,0 +1,58 @@
+[
+  {
+    "id": "language",
+    "label": "Artistic language"
+  },
+  {
+    "id": "medium",
+    "label": "Medium & technique"
+  },
+  {
+    "id": "linework",
+    "label": "Linework"
+  },
+  {
+    "id": "shading",
+    "label": "Shading & tonal treatment"
+  },
+  {
+    "id": "rendering",
+    "label": "Rendering & realism"
+  },
+  {
+    "id": "color",
+    "label": "Color"
+  },
+  {
+    "id": "light",
+    "label": "Light rendering"
+  },
+  {
+    "id": "texture",
+    "label": "Texture & print"
+  },
+  {
+    "id": "finish",
+    "label": "Detail & finish"
+  },
+  {
+    "id": "stylization",
+    "label": "Stylization"
+  },
+  {
+    "id": "ornament",
+    "label": "Decoration"
+  },
+  {
+    "id": "composition",
+    "label": "Composition & framing"
+  },
+  {
+    "id": "content",
+    "label": "Subject / scene / outfit"
+  },
+  {
+    "id": "other",
+    "label": "Other / review"
+  }
+]

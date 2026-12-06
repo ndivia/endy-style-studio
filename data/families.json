@@ -1,0 +1,252 @@
+[
+  {
+    "id": "anime_cinematic_glamour",
+    "label": "Anime · Cinematic & Glamour",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "cinematic",
+    "label": "Cinematic",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "anime_glamour",
+    "label": "Anime glamour",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "coquette",
+    "label": "Coquette",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "2_5d",
+    "label": "2.5D",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "editorial",
+    "label": "Editorial",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "anime_painterly_atmospheric",
+    "label": "Anime · Painterly & Atmospheric",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "painterly",
+    "label": "Painterly",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "soft_atmosphere",
+    "label": "Soft atmosphere",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "graphic_glam_2_5d",
+    "label": "Graphic Glam · 2.5D",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "graphic",
+    "label": "Graphic",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "vintage_glamour",
+    "label": "Vintage glamour",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "anime_cel_hybrid_rendering",
+    "label": "Anime · Cel & Hybrid Rendering",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "cel_shading",
+    "label": "Cel shading",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "hybrid_rendering",
+    "label": "Hybrid rendering",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "halftone",
+    "label": "Halftone",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "ink_noir_sketch",
+    "label": "Ink · Noir & Sketch",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "ink",
+    "label": "Ink",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "linework",
+    "label": "Linework",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "gothic",
+    "label": "Gothic",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "illustration_narrative_concept",
+    "label": "Illustration · Narrative & Concept",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "narrative",
+    "label": "Narrative",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "concept_art",
+    "label": "Concept art",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "clear_line",
+    "label": "Clear line",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "rich_shading",
+    "label": "Rich shading",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "color_album",
+    "label": "Color album",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "experimental",
+    "label": "Experimental",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "anime",
+    "label": "Anime",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "80s_pop",
+    "label": "80s pop",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "technical_drawing",
+    "label": "Technical drawing",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "decorative_nouveau_kawaii",
+    "label": "Decorative · Nouveau & Kawaii",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "ornamental",
+    "label": "Ornamental",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "decorative",
+    "label": "Decorative",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "japonisme",
+    "label": "Japonisme",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "chromatic",
+    "label": "Chromatic",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "pop_street_graffiti",
+    "label": "Pop · Street & Graffiti",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "pop",
+    "label": "Pop",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "street_fashion",
+    "label": "Street fashion",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "realism_cinematic_candid",
+    "label": "Realism · Cinematic & Candid",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "realism",
+    "label": "Realism",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "natural_framing",
+    "label": "Natural framing",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "neo_vintage_glamour",
+    "label": "Neo-vintage glamour",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "portrait",
+    "label": "Portrait",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "retro_fantasy_sci_fi",
+    "label": "Retro · Fantasy & Sci-Fi",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "retro",
+    "label": "Retro",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "fantasy_sci_fi",
+    "label": "Fantasy / Sci-Fi",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "pulp",
+    "label": "Pulp",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "surrealism_monumental_mythic",
+    "label": "Surrealism · Monumental & Mythic",
+    "kind": "legacy_category"
+  },
+  {
+    "id": "monumental",
+    "label": "Monumental",
+    "kind": "legacy_label"
+  },
+  {
+    "id": "surreal",
+    "label": "Surreal",
+    "kind": "legacy_label"
+  }
+]

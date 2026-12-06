@@ -1,0 +1,6631 @@
+[
+  {
+    "id": "glamorous_anime_illustration",
+    "label": "glamorous anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_anime_features",
+    "label": "refined anime features",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_realistic_modeling",
+    "label": "selective realistic modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_tonal_shading",
+    "label": "rich tonal shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_lighting",
+    "label": "cinematic lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atmospheric_depth",
+    "label": "atmospheric depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_illustrative_finish",
+    "label": "polished illustrative finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photorealistic_rendering",
+    "label": "photorealistic rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_lighting",
+    "label": "flat lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "washed_out_colors",
+    "label": "washed out colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_shading",
+    "label": "muddy shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crude_lineart",
+    "label": "crude lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chibi_proportions",
+    "label": "chibi proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "blurred_facial_details",
+    "label": "blurred facial details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_painterly_shading",
+    "label": "soft painterly shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_tonal_colors",
+    "label": "rich tonal colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "diffused_cinematic_light",
+    "label": "diffused cinematic light",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harsh_flat_lighting",
+    "label": "harsh flat lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_sharpening",
+    "label": "excessive sharpening",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_backgrounds",
+    "label": "flat backgrounds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_studio_lighting",
+    "label": "sterile studio lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_black_outlines",
+    "label": "heavy black outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_hard_cel_shading",
+    "label": "uniformly hard cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "oversaturated_colors",
+    "label": "oversaturated colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "candid_moment",
+    "label": "candid moment",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "spontaneous_pose",
+    "label": "spontaneous pose",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_gestures",
+    "label": "natural gestures",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stiff_mannequin_poses",
+    "label": "stiff mannequin poses",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rigid_symmetrical_staging",
+    "label": "rigid symmetrical staging",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_expressions",
+    "label": "exaggerated expressions",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_cinematic_anime_illustration",
+    "label": "vintage cinematic anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_anime_features",
+    "label": "subtle anime features",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "naturally_shaded_skin",
+    "label": "naturally shaded skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "analog_color_grading",
+    "label": "analog color grading",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "fine_film_grain",
+    "label": "fine film grain",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "nostalgic_atmosphere",
+    "label": "nostalgic atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_contemporary_digital_finish",
+    "label": "glossy contemporary digital finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neon_cyberpunk_palette",
+    "label": "neon cyberpunk palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_flat_cel_shading",
+    "label": "uniformly flat cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plastic_skin",
+    "label": "plastic skin",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_anime_illustration",
+    "label": "restrained anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_proportions",
+    "label": "natural proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_anime_facial_features",
+    "label": "subtle anime facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_lighting",
+    "label": "natural lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photographic_framing",
+    "label": "photographic framing",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "understated_stylization",
+    "label": "understated stylization",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_anatomy",
+    "label": "exaggerated anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photorealistic_facial_rendering",
+    "label": "photorealistic facial rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_stylization",
+    "label": "excessive stylization",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distorted_facial_features",
+    "label": "distorted facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_painterly_distortion",
+    "label": "muddy painterly distortion",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "velvet_coquette_anime_2_5",
+    "label": "velvet coquette anime 2.5",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_real_polish",
+    "label": "soft real polish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_adult_anime_character_design",
+    "label": "refined adult anime character design",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_feminine_features",
+    "label": "elegant feminine features",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_variable_weight_linework",
+    "label": "delicate variable-weight linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_graphic_silhouette",
+    "label": "clean graphic silhouette",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "velvety_luminous_skin",
+    "label": "velvety luminous skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_realistic_facial_modeling",
+    "label": "soft realistic facial modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_2_5d_shading",
+    "label": "selective 2.5D shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_tonal_gradients",
+    "label": "subtle tonal gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_fabric_textures",
+    "label": "refined fabric textures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_lace",
+    "label": "delicate lace",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "satin_ribbons",
+    "label": "satin ribbons",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_bows",
+    "label": "elegant bows",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_coquette_fashion",
+    "label": "sophisticated coquette fashion",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_directional_lighting",
+    "label": "soft directional lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_controlled_colors",
+    "label": "rich controlled colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_anime_illustration",
+    "label": "polished anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_glamour",
+    "label": "subtle glamour",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_adult_anatomy",
+    "label": "natural adult anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photorealism",
+    "label": "photorealism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "childish_proportions",
+    "label": "childish proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chibi",
+    "label": "chibi",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_doll_face",
+    "label": "exaggerated doll face",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_airbrushing",
+    "label": "excessive airbrushing",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_cel_only_shading",
+    "label": "hard cel-only shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_lifeless_rendering",
+    "label": "flat lifeless rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_gloss",
+    "label": "excessive gloss",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "overly_saturated_colors",
+    "label": "overly saturated colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cluttered_accessories",
+    "label": "cluttered accessories",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_gradients",
+    "label": "muddy gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_cgi",
+    "label": "glossy CGI",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_fashion_photography",
+    "label": "generic fashion photography",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_editorial_anime_2_5",
+    "label": "cinematic editorial anime 2.5",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_glamour_realism",
+    "label": "crisp glamour realism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "preserved_anime_facial_identity",
+    "label": "preserved anime facial identity",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_refined_anime_linework",
+    "label": "crisp refined anime linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_variable_line_weight",
+    "label": "controlled variable line weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_silhouette_contours",
+    "label": "clean silhouette contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_dimensional_cel_shading",
+    "label": "rich dimensional cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_photographic_realism",
+    "label": "selective photographic realism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_skin_and_fabric_materials",
+    "label": "realistic skin and fabric materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_glamour_posing",
+    "label": "sophisticated glamour posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "candid_editorial_gestures",
+    "label": "candid editorial gestures",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_editorial_lighting",
+    "label": "cinematic editorial lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_chromatic_contrast",
+    "label": "controlled chromatic contrast",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_environmental_depth",
+    "label": "realistic environmental depth",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photographic_composition",
+    "label": "photographic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atmospheric_perspective",
+    "label": "atmospheric perspective",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_anime_rendering",
+    "label": "polished anime rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_shades",
+    "label": "rich shades",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_facial_modeling",
+    "label": "refined facial modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sharp_selective_details",
+    "label": "sharp selective details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "full_photorealism",
+    "label": "full photorealism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "westernized_anime_face",
+    "label": "westernized anime face",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_american_comic_outlines",
+    "label": "heavy american comic outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_cel_only_shading",
+    "label": "flat cel-only shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_fashion_anatomy",
+    "label": "exaggerated fashion anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distorted_proportions",
+    "label": "distorted proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_bloom",
+    "label": "excessive bloom",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "artificial_glamour_lighting",
+    "label": "artificial glamour lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_blurry_linework",
+    "label": "soft blurry linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_painterly_rendering",
+    "label": "excessive painterly rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "oversaturated_skin",
+    "label": "oversaturated skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stiff_posing",
+    "label": "stiff posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cluttered_composition",
+    "label": "cluttered composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_anime_illustration",
+    "label": "painterly anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "recognizable_anime_features",
+    "label": "recognizable anime features",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_expressive_brushwork",
+    "label": "soft expressive brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_oil_paint_texture",
+    "label": "subtle oil paint texture",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_tonal_transitions",
+    "label": "rich tonal transitions",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "softly_modeled_forms",
+    "label": "softly modeled forms",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_comic_outlines",
+    "label": "heavy comic outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_flat_colors",
+    "label": "uniformly flat colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harsh_cel_boundaries",
+    "label": "harsh cel boundaries",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_vector_rendering",
+    "label": "flat vector rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_painterly_anime_illustration",
+    "label": "cinematic painterly anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_brushwork",
+    "label": "rich brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_cel_shading",
+    "label": "soft cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "volumetric_lighting",
+    "label": "volumetric lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dramatic_color_grading",
+    "label": "dramatic color grading",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_comic_inking",
+    "label": "heavy comic inking",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_flat_vector_colors",
+    "label": "uniformly flat vector colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_lighting",
+    "label": "weak lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_brushwork",
+    "label": "muddy brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plastic_materials",
+    "label": "plastic materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "matte_gouache_texture",
+    "label": "matte gouache texture",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_edged_graphic_shadow_shapes",
+    "label": "soft-edged graphic shadow shapes",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muted_rich_palette",
+    "label": "muted rich palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "warm_light",
+    "label": "warm light",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_plastic_skin",
+    "label": "glossy plastic skin",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_hard_cel_boundaries",
+    "label": "uniformly hard cel boundaries",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neon_saturation",
+    "label": "neon saturation",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "textureless_airbrush_rendering",
+    "label": "textureless airbrush rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_cgi",
+    "label": "sterile CGI",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_volumetric_glow",
+    "label": "excessive volumetric glow",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "romantic_anime_illustration",
+    "label": "romantic anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_painterly_brushwork",
+    "label": "delicate painterly brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "luminous_natural_light",
+    "label": "luminous natural light",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_rich_colors",
+    "label": "subtle rich colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dreamy_atmosphere",
+    "label": "dreamy atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harsh_contrast",
+    "label": "harsh contrast",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_black_shadow_masses",
+    "label": "heavy black shadow masses",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neon_palette",
+    "label": "neon palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_cel_boundaries",
+    "label": "hard cel boundaries",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "gritty_textures",
+    "label": "gritty textures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "aggressive_comic_inking",
+    "label": "aggressive comic inking",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cold_sterile_lighting",
+    "label": "cold sterile lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atmospheric_anime_illustration",
+    "label": "atmospheric anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_light",
+    "label": "natural light",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_depth",
+    "label": "subtle depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "environment_led_composition",
+    "label": "environment-led composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "quiet_mood",
+    "label": "quiet mood",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_outlines",
+    "label": "heavy outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_cel_shadows",
+    "label": "hard cel shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "aggressive_contrast",
+    "label": "aggressive contrast",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_dense_detail",
+    "label": "uniformly dense detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glamorous_anime_comic_illustration",
+    "label": "glamorous anime-comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bold_outlines",
+    "label": "bold outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_shapes",
+    "label": "clean shapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "strong_silhouette",
+    "label": "strong silhouette",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "saturated_local_colors",
+    "label": "saturated local colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "graphic_cel_shading",
+    "label": "graphic cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_dimensional_modeling",
+    "label": "selective dimensional modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_directional_lighting",
+    "label": "controlled directional lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_graphic_finish",
+    "label": "polished graphic finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "diffuse_painterly_blending",
+    "label": "diffuse painterly blending",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_outlines",
+    "label": "weak outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_colors",
+    "label": "muddy colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniform_airbrush_shading",
+    "label": "uniform airbrush shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rough_sketch_lines",
+    "label": "rough sketch lines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "low_contrast",
+    "label": "low contrast",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glamorous_comic_illustration",
+    "label": "glamorous comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "thick_bold_outlines",
+    "label": "thick bold outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sharply_defined_shapes",
+    "label": "sharply defined shapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_edged_cel_shadows",
+    "label": "hard-edged cel shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "minimal_gradients",
+    "label": "minimal gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_dimensional_volume",
+    "label": "selective dimensional volume",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "high_graphic_contrast",
+    "label": "high graphic contrast",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "diffuse_realistic_shading",
+    "label": "diffuse realistic shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_blending",
+    "label": "painterly blending",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "faint_outlines",
+    "label": "faint outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_gradients",
+    "label": "excessive gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "airbrushed_skin",
+    "label": "airbrushed skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glamorous_retro_pop_comic_illustration",
+    "label": "glamorous retro-pop comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "saturated_retro_palette",
+    "label": "saturated retro palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_facial_volume",
+    "label": "selective facial volume",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_print_texture",
+    "label": "vintage print texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_halftone_grain",
+    "label": "subtle halftone grain",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_digital_surfaces",
+    "label": "sterile digital surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_airbrush_shading",
+    "label": "soft airbrush shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muted_colors",
+    "label": "muted colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "gradient_dominated_shading",
+    "label": "gradient-dominated shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_brushwork",
+    "label": "painterly brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_anime_comic_illustration",
+    "label": "polished anime-comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_visible_outlines",
+    "label": "refined visible outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "softly_modeled_realistic_forms",
+    "label": "softly modeled realistic forms",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_gradients",
+    "label": "subtle gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_facial_planes",
+    "label": "natural facial planes",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "luminous_skin_shading",
+    "label": "luminous skin shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_cinematic_lighting",
+    "label": "controlled cinematic lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clear_graphic_separation",
+    "label": "clear graphic separation",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "blurred_painterly_edges",
+    "label": "blurred painterly edges",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_contour_definition",
+    "label": "weak contour definition",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_semi_realistic_illustration_with_subtle_anime_facial_stylization",
+    "label": "polished semi-realistic illustration with subtle anime facial stylization",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_facial_planes",
+    "label": "refined facial planes",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_luminous_skin",
+    "label": "soft luminous skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_illustrated_hair",
+    "label": "expressive illustrated hair",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_cinematic_shading",
+    "label": "rich cinematic shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_fine_linework",
+    "label": "controlled fine linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_anime_facial_proportions",
+    "label": "exaggerated anime facial proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_black_inking",
+    "label": "heavy black inking",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "diffuse_airbrushing",
+    "label": "diffuse airbrushing",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_blur",
+    "label": "painterly blur",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chibi_features",
+    "label": "chibi features",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_color_separation",
+    "label": "muddy color separation",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_semi_realistic_graphic_illustration",
+    "label": "polished semi-realistic graphic illustration",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_anatomy",
+    "label": "realistic anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "softly_modeled_skin_volume",
+    "label": "softly modeled skin volume",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_linework",
+    "label": "controlled linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sculpted_hair_masses",
+    "label": "sculpted hair masses",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_lighting_and_depth",
+    "label": "cinematic lighting and depth",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_flat_forms",
+    "label": "uniformly flat forms",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_painterly_blending",
+    "label": "muddy painterly blending",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distorted_anatomy",
+    "label": "distorted anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_hatching",
+    "label": "excessive hatching",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "defined_anime_character_shapes",
+    "label": "defined anime character shapes",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dominant_hard_edged_cel_shadows",
+    "label": "dominant hard-edged cel shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_realistic_modeling_within_lit_areas",
+    "label": "selective realistic modeling within lit areas",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_linework",
+    "label": "crisp linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_local_colors",
+    "label": "rich local colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "deep_graphic_shadows",
+    "label": "deep graphic shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_volumetric_light",
+    "label": "cinematic volumetric light",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rim_lighting",
+    "label": "rim lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "diffuse_airbrushed_shading",
+    "label": "diffuse airbrushed shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_linework",
+    "label": "weak linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_flat_lighting",
+    "label": "uniformly flat lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_shadow_boundaries",
+    "label": "muddy shadow boundaries",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_painterly_blending",
+    "label": "excessive painterly blending",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_american_glamour_2_5",
+    "label": "vintage american glamour 2.5",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "classic_american_glamour_illustration",
+    "label": "classic american glamour illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "mid_century_editorial_illustration",
+    "label": "mid-century editorial illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_adult_feminine_character_design",
+    "label": "elegant adult feminine character design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_vintage_beauty",
+    "label": "refined vintage beauty",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_illustrative_linework",
+    "label": "polished illustrative linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_2_5d_modeling",
+    "label": "selective 2.5D modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_dimensional_skin_shading",
+    "label": "soft dimensional skin shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_anatomy",
+    "label": "natural anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_vintage_color_palette",
+    "label": "sophisticated vintage color palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "warm_studio_highlights",
+    "label": "warm studio highlights",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "gentle_chiaroscuro",
+    "label": "gentle chiaroscuro",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_fashion_illustration",
+    "label": "elegant fashion illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_fabric_rendering",
+    "label": "refined fabric rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_analog_print_texture",
+    "label": "subtle analog print texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_natural_posing",
+    "label": "expressive natural posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_painterly_graphic_finish",
+    "label": "polished painterly-graphic finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "classic_magazine_illustration_aesthetic",
+    "label": "classic magazine illustration aesthetic",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_glamour_composition",
+    "label": "cinematic glamour composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_anime_cel_shading",
+    "label": "generic anime cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_pin_up_caricature",
+    "label": "exaggerated pin-up caricature",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neon_cyberpunk_colors",
+    "label": "neon cyberpunk colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "extreme_anatomical_exaggeration",
+    "label": "extreme anatomical exaggeration",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_vintage_colors",
+    "label": "muddy vintage colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_sepia",
+    "label": "excessive sepia",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distressed_grunge_texture",
+    "label": "distressed grunge texture",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_painterly_abstraction",
+    "label": "excessive painterly abstraction",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "modern_sterile_commercial_photography",
+    "label": "modern sterile commercial photography",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "anime_character_design",
+    "label": "anime character design",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_edged_cel_shadow_shapes",
+    "label": "hard-edged cel shadow shapes",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_soft_gradients_within_lit_areas",
+    "label": "selective soft gradients within lit areas",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "strong_rim_light_and_backlight",
+    "label": "strong rim light and backlight",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "volumetric_glow",
+    "label": "volumetric glow",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_haze_and_bloom",
+    "label": "restrained haze and bloom",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_cinematic_color_grading",
+    "label": "rich cinematic color grading",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photorealistic_character_rendering",
+    "label": "photorealistic character rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_shadow_structure",
+    "label": "weak shadow structure",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "washed_out_contrast",
+    "label": "washed out contrast",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "graphic_anime_comic_illustration",
+    "label": "graphic anime-comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bold_black_lineart_with_varied_line_weight",
+    "label": "bold black lineart with varied line weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_contours",
+    "label": "crisp contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "large_readable_shapes",
+    "label": "large readable shapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "separated_hair_locks",
+    "label": "separated hair locks",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_cel_shading",
+    "label": "hard cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_soft_tonal_transitions",
+    "label": "selective soft tonal transitions",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_local_colors",
+    "label": "controlled local colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_shadow_boundaries",
+    "label": "crisp shadow boundaries",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_glossy_highlights",
+    "label": "selective glossy highlights",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_anime_eyes",
+    "label": "expressive anime eyes",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_stylized_anatomy",
+    "label": "clean stylized anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "saturated_palette",
+    "label": "saturated palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_lineart",
+    "label": "weak lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_shapes",
+    "label": "muddy shapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "blurred_shadow_boundaries",
+    "label": "blurred shadow boundaries",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sketchy_contours",
+    "label": "sketchy contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_adult_anime_illustration",
+    "label": "refined adult anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_graphic_cel_shadows",
+    "label": "crisp graphic cel shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_velvety_skin_shading_within_defined_shadow_shapes",
+    "label": "soft velvety skin shading within defined shadow shapes",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "precise_variable_weight_lineart",
+    "label": "precise variable-weight lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_skin_gradients",
+    "label": "subtle skin gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_metallic_details",
+    "label": "crisp metallic details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_flat_skin_shading",
+    "label": "uniformly flat skin shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_cel_boundaries",
+    "label": "weak cel boundaries",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_lineart",
+    "label": "muddy lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_fantasy_anime_illustration",
+    "label": "polished fantasy anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_semi_realistic_modeling",
+    "label": "refined semi-realistic modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_gemstone_palette",
+    "label": "rich gemstone palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "luminous_translucent_accents",
+    "label": "luminous translucent accents",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "iridescent_details",
+    "label": "iridescent details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "intricate_metallic_surfaces",
+    "label": "intricate metallic surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_volumetric_lighting",
+    "label": "soft volumetric lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dull_uniform_colors",
+    "label": "dull uniform colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_matte_materials",
+    "label": "uniformly matte materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plastic_looking_materials",
+    "label": "plastic-looking materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "washed_out_lighting",
+    "label": "washed out lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_semi_realistic_anime_illustration",
+    "label": "crisp semi-realistic anime illustration",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_adult_anime_features",
+    "label": "refined adult anime features",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_facial_planes",
+    "label": "clean facial planes",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sharp_shape_definition",
+    "label": "sharp shape definition",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_soft_shading",
+    "label": "selective soft shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sculpted_hair_locks",
+    "label": "sculpted hair locks",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clear_silhouette",
+    "label": "clear silhouette",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_skin_modeling",
+    "label": "subtle skin modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_tonal_transitions",
+    "label": "controlled tonal transitions",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_facial_planes",
+    "label": "muddy facial planes",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "blurry_contours",
+    "label": "blurry contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "over_smoothed_hair",
+    "label": "over-smoothed hair",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_halftone_anime_2_5_rich",
+    "label": "vintage halftone anime 2.5 rich",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_graphic_anime_illustration",
+    "label": "rich graphic anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dense_selective_halftone",
+    "label": "dense selective halftone",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "developed_print_textures",
+    "label": "developed print textures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "layered_graphic_shadows",
+    "label": "layered graphic shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_readable_color_masses",
+    "label": "rich readable color masses",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "increased_environmental_detail",
+    "label": "increased environmental detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "greater_atmospheric_depth",
+    "label": "greater atmospheric depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_print_character",
+    "label": "vintage print character",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_anime_comic_finish",
+    "label": "polished anime-comic finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "semi_realistic_drift",
+    "label": "semi-realistic drift",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_realistic_modeling",
+    "label": "excessive realistic modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_airbrushed_shading",
+    "label": "soft airbrushed shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_details",
+    "label": "muddy details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "illegible_halftone",
+    "label": "illegible halftone",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "monochrome_noir_anime_illustration",
+    "label": "monochrome noir anime illustration",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "high_contrast_black_ink_masses",
+    "label": "high contrast black ink masses",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "white_negative_space",
+    "label": "white negative space",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "semi_realistic_anime_linework",
+    "label": "semi-realistic anime linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_grey_modeling",
+    "label": "selective grey modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dry_brush_texture",
+    "label": "dry-brush texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ink_splashes",
+    "label": "ink splashes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "colored_pigments",
+    "label": "colored pigments",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "pastel_colors",
+    "label": "pastel colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "noir_anime_ink_illustration",
+    "label": "noir anime ink illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "predominantly_black_and_white",
+    "label": "predominantly black and white",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "one_restrained_accent_color_in_selected_areas",
+    "label": "one restrained accent color in selected areas",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "high_contrast_inkwork",
+    "label": "high contrast inkwork",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "solid_black_masses",
+    "label": "solid black masses",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "broad_full_color_fills",
+    "label": "broad full-color fills",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "multicolor_palette",
+    "label": "multicolor palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rainbow_colors",
+    "label": "rainbow colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "one_selective_accent_color",
+    "label": "one selective accent color",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "directional_colored_trails_following_the_subject_s_movement",
+    "label": "directional colored trails following the subject's movement",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "localized_motion_blur_in_the_trails",
+    "label": "localized motion blur in the trails",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_main_subject",
+    "label": "crisp main subject",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "high_contrast_ink_masses",
+    "label": "high contrast ink masses",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "unrelated_decorative_trails",
+    "label": "unrelated decorative trails",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "motion_blur_across_the_face",
+    "label": "motion blur across the face",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_ink_and_wash_illustration",
+    "label": "cinematic ink-and-wash illustration",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_brushwork",
+    "label": "expressive brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "translucent_ink_washes",
+    "label": "translucent ink washes",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sparse_selective_detail",
+    "label": "sparse selective detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generous_negative_space",
+    "label": "generous negative space",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_composition",
+    "label": "cinematic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "visible_paper_texture",
+    "label": "visible paper texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_digital_surfaces",
+    "label": "glossy digital surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniform_hard_comic_outlines",
+    "label": "uniform hard comic outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "saturated_pop_colors",
+    "label": "saturated pop colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "textureless_airbrush_gradients",
+    "label": "textureless airbrush gradients",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "anime_comic_line_illustration",
+    "label": "anime-comic line illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "precise_clean_contours",
+    "label": "precise clean contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_facial_linework",
+    "label": "refined facial linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_pencil_accents",
+    "label": "selective pencil accents",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "visible_underdrawing_in_selected_areas",
+    "label": "visible underdrawing in selected areas",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_construction_strokes",
+    "label": "expressive construction strokes",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dynamic_motion_lines",
+    "label": "dynamic motion lines",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "occasional_rough_edges",
+    "label": "occasional rough edges",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_sketch_hybrid",
+    "label": "polished sketch hybrid",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "fully_painted_surfaces",
+    "label": "fully painted surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dominant_solid_ink_masses",
+    "label": "dominant solid ink masses",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_rough_linework",
+    "label": "uniformly rough linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_cel_shading",
+    "label": "heavy cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_contours",
+    "label": "muddy contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniform_pencil_texture",
+    "label": "uniform pencil texture",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "invisible_lineart",
+    "label": "invisible lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crooked_gothic_cartoon",
+    "label": "crooked gothic cartoon",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ink_and_shadow",
+    "label": "ink and shadow",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stylized_gothic_cartoon_illustration",
+    "label": "stylized gothic cartoon illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "deliberately_crooked_architecture",
+    "label": "deliberately crooked architecture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "warped_perspective",
+    "label": "warped perspective",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elongated_theatrical_silhouettes",
+    "label": "elongated theatrical silhouettes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_black_ink_linework",
+    "label": "expressive black ink linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "irregular_contour_weight",
+    "label": "irregular contour weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "deep_solid_black_shadows",
+    "label": "deep solid black shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_angular_shapes",
+    "label": "exaggerated angular shapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "eerie_storybook_atmosphere",
+    "label": "eerie storybook atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "macabre_visual_storytelling",
+    "label": "macabre visual storytelling",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "twisted_trees",
+    "label": "twisted trees",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distorted_gothic_interiors",
+    "label": "distorted gothic interiors",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dramatic_chiaroscuro",
+    "label": "dramatic chiaroscuro",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_muted_colors",
+    "label": "selective muted colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "strong_negative_space",
+    "label": "strong negative space",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "handmade_ink_texture",
+    "label": "handmade ink texture",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_character_gestures",
+    "label": "expressive character gestures",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_cartoon_deformation",
+    "label": "controlled cartoon deformation",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_gothic_composition",
+    "label": "cinematic gothic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_3d_animation",
+    "label": "glossy 3D animation",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_cute_cartoon",
+    "label": "generic cute cartoon",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_disney_style_rendering",
+    "label": "polished disney-style rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_architectural_geometry",
+    "label": "realistic architectural geometry",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "perfectly_straight_perspective",
+    "label": "perfectly straight perspective",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bright_cheerful_palette",
+    "label": "bright cheerful palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_shadows",
+    "label": "weak shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniform_vector_outlines",
+    "label": "uniform vector outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "random_anatomical_mistakes",
+    "label": "random anatomical mistakes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_inkwork",
+    "label": "muddy inkwork",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_surface_detail",
+    "label": "excessive surface detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_graphic_novel_illustration",
+    "label": "cinematic graphic novel illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_painterly_brushwork",
+    "label": "expressive painterly brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "watercolor_like_textures",
+    "label": "watercolor-like textures",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dramatic_lighting",
+    "label": "dramatic lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "narrative_composition",
+    "label": "narrative composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_hard_anime_cel_shading",
+    "label": "uniformly hard anime cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_atmosphere",
+    "label": "flat atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "poetic_narrative_comic_illustration",
+    "label": "poetic narrative comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_adult_anime_comic_characters",
+    "label": "refined adult anime-comic characters",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_organic_linework",
+    "label": "delicate organic linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegantly_simplified_anatomy",
+    "label": "elegantly simplified anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_expressions",
+    "label": "subtle expressions",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_cel_shading",
+    "label": "restrained cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harmonious_palette",
+    "label": "harmonious palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "simple_atmospheric_backgrounds",
+    "label": "simple atmospheric backgrounds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "quiet_cinematic_composition",
+    "label": "quiet cinematic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "explosive_pop_comic_staging",
+    "label": "explosive pop-comic staging",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "melodramatic_expressions",
+    "label": "melodramatic expressions",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cluttered_backgrounds",
+    "label": "cluttered backgrounds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_visual_effects",
+    "label": "excessive visual effects",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_european_comic_illustration",
+    "label": "clean european comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ligne_claire_influence",
+    "label": "ligne claire influence",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_black_lineart_with_controlled_varied_line_weight",
+    "label": "crisp black lineart with controlled varied line weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_local_colors",
+    "label": "clean local colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_graphic_shadows",
+    "label": "restrained graphic shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_soft_modeling",
+    "label": "selective soft modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_illustrated_materials",
+    "label": "realistic illustrated materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "softly_modeled_skin",
+    "label": "softly modeled skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "precise_environmental_drawing",
+    "label": "precise environmental drawing",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_paper_texture",
+    "label": "subtle paper texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_european_album_finish",
+    "label": "polished european album finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "diffuse_anime_airbrushing",
+    "label": "diffuse anime airbrushing",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_halftone",
+    "label": "heavy halftone",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "visible_dithering",
+    "label": "visible dithering",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "american_pop_comic_rendering",
+    "label": "american pop-comic rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distressed_newspaper_printing",
+    "label": "distressed newspaper printing",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_bloom",
+    "label": "heavy bloom",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_manga_effects",
+    "label": "exaggerated manga effects",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "over_rendered_surfaces",
+    "label": "over-rendered surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "franco_belgian_color_comic_illustration",
+    "label": "franco-belgian color comic illustration",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bande_dessinee",
+    "label": "bande dessinée",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "single_comic_panel",
+    "label": "single comic panel",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_black_lineart",
+    "label": "crisp black lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_varied_line_weight",
+    "label": "controlled varied line weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_color_shading",
+    "label": "rich color shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_soft_tonal_modeling",
+    "label": "selective soft tonal modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_detailed_environments",
+    "label": "clean detailed environments",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "precise_object_definition",
+    "label": "precise object definition",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "balanced_narrative_composition",
+    "label": "balanced narrative composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_european_comic_album_finish",
+    "label": "polished european comic album finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_airbrushed_anime_rendering",
+    "label": "soft airbrushed anime rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_or_blurred_lineart",
+    "label": "weak or blurred lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_3d_cgi",
+    "label": "glossy 3D CGI",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "distressed_newspaper_print",
+    "label": "distressed newspaper print",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "multi_panel_layout",
+    "label": "multi-panel layout",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "speech_bubbles",
+    "label": "speech bubbles",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "text",
+    "label": "text",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "watermark",
+    "label": "watermark",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "franco_belgian_bd_2_5_anime",
+    "label": "franco-belgian bd 2.5 anime",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_large_anime_eyes",
+    "label": "expressive large anime eyes",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_compact_nose",
+    "label": "delicate compact nose",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_facial_features",
+    "label": "soft facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "voluminous_structured_anime_hair",
+    "label": "voluminous structured anime hair",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_european_bande_dessinee_linework",
+    "label": "clean european bande dessinée linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_variable_weight_contours",
+    "label": "crisp variable-weight contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_ligne_claire_influence",
+    "label": "refined ligne claire influence",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_dimensional_shading",
+    "label": "rich dimensional shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_realism",
+    "label": "selective realism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_integrated_halftone_texture",
+    "label": "subtle integrated halftone texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_atmospheric_depth",
+    "label": "controlled atmospheric depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_european_comic_illustration",
+    "label": "polished european comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_color_separation",
+    "label": "elegant color separation",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_graphic_readability",
+    "label": "refined graphic readability",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "westernized_facial_features",
+    "label": "westernized facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_european_comic_face",
+    "label": "generic european comic face",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "american_superhero_comic_style",
+    "label": "american superhero comic style",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_muscular_comic_anatomy",
+    "label": "heavy muscular comic anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_linework",
+    "label": "muddy linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_halftone",
+    "label": "excessive halftone",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_facial_identity",
+    "label": "weak facial identity",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_realistic_facial_reconstruction",
+    "label": "excessive realistic facial reconstruction",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "franco_belgian_coquette_halftone_2_5_rich",
+    "label": "franco-belgian coquette halftone 2.5 rich",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_european_bande_dessinee_illustration",
+    "label": "elegant european bande dessinée illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_ligne_claire",
+    "label": "refined ligne claire",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "crisp_variable_weight_lineart",
+    "label": "crisp variable-weight lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "adult_anime_comic_character_design",
+    "label": "adult anime-comic character design",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "integrated_halftone_textures",
+    "label": "integrated halftone textures",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dense_selective_print_dots",
+    "label": "dense selective print dots",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_lace_patterns",
+    "label": "delicate lace patterns",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_ribbons",
+    "label": "decorative ribbons",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_coquette_fashion",
+    "label": "refined coquette fashion",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_skin_modeling",
+    "label": "polished skin modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_controlled_palette",
+    "label": "rich controlled palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_vintage_print_character",
+    "label": "subtle vintage print character",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_depth",
+    "label": "cinematic depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "readable_environmental_detail",
+    "label": "readable environmental detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_european_comic_finish",
+    "label": "sophisticated european comic finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_manga_rendering",
+    "label": "generic manga rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chaotic_halftone_overlay",
+    "label": "chaotic halftone overlay",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "random_print_dots",
+    "label": "random print dots",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_dithering",
+    "label": "excessive dithering",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_painterly_blending",
+    "label": "heavy painterly blending",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_accessories",
+    "label": "excessive accessories",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "illegible_details",
+    "label": "illegible details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "single_full_frame_retro_american_newspaper_comic_illustration",
+    "label": "single full-frame retro american newspaper comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "one_continuous_scene",
+    "label": "one continuous scene",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bold_black_outlines_with_varied_line_weight",
+    "label": "bold black outlines with varied line weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_graphic_cel_shadows",
+    "label": "hard graphic cel shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vibrant_flat_color_masses",
+    "label": "vibrant flat color masses",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vivid_1980s_pop_palette",
+    "label": "vivid 1980s pop palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "pronounced_halftone_dots",
+    "label": "pronounced halftone dots",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_ink_registration_imperfections",
+    "label": "subtle ink registration imperfections",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_comic_characters",
+    "label": "expressive comic characters",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "strong_silhouettes",
+    "label": "strong silhouettes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "narrative_staging",
+    "label": "narrative staging",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "panel_borders",
+    "label": "panel borders",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_text",
+    "label": "excessive text",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_anime_airbrushing",
+    "label": "soft anime airbrushing",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_vector_surfaces",
+    "label": "sterile vector surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hyper_detailed_photographic_textures",
+    "label": "hyper-detailed photographic textures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "anime_comic_concept_painting",
+    "label": "anime-comic concept painting",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "matte_digital_gouache_texture",
+    "label": "matte digital gouache texture",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dry_brush_marks",
+    "label": "dry-brush marks",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "broad_painted_color_masses",
+    "label": "broad painted color masses",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "irregular_softened_edges",
+    "label": "irregular softened edges",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_sketch_lines_and_underdrawing",
+    "label": "selective sketch lines and underdrawing",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_contour_fragments",
+    "label": "expressive contour fragments",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atmospheric_brushwork",
+    "label": "atmospheric brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "softly_painted_facial_forms",
+    "label": "softly painted facial forms",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dynamic_hair_strokes",
+    "label": "dynamic hair strokes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "textured_background",
+    "label": "textured background",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "warm_cinematic_color_interaction",
+    "label": "warm cinematic color interaction",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "deliberately_unfinished_passages",
+    "label": "deliberately unfinished passages",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniform_hard_ink_contours",
+    "label": "uniform hard ink contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "perfectly_clean_vector_lineart",
+    "label": "perfectly clean vector lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cel_only_shading",
+    "label": "cel-only shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_polished_anime_surfaces",
+    "label": "glossy polished anime surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "textureless_airbrushing",
+    "label": "textureless airbrushing",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "uniformly_sharp_edges",
+    "label": "uniformly sharp edges",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rigid_contour_separation",
+    "label": "rigid contour separation",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "technical_ligne_claire_2_5",
+    "label": "technical ligne claire 2.5",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dense_coherent_linework",
+    "label": "dense coherent linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hierarchical_technical_detailing",
+    "label": "hierarchical technical detailing",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "precise_mechanical_construction",
+    "label": "precise mechanical construction",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "consistent_perspective",
+    "label": "consistent perspective",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "readable_micro_detail",
+    "label": "readable micro-detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_contour_weight",
+    "label": "controlled contour weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_technical_drawing",
+    "label": "clean technical drawing",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "european_comic_illustration",
+    "label": "european comic illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clear_structural_separation",
+    "label": "clear structural separation",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "believable_machinery",
+    "label": "believable machinery",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "functional_object_design",
+    "label": "functional object design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "layered_mechanical_components",
+    "label": "layered mechanical components",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "precise_architectural_drawing",
+    "label": "precise architectural drawing",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weathered_surfaces",
+    "label": "weathered surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_material_wear",
+    "label": "realistic material wear",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_graphic_shading",
+    "label": "restrained graphic shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "high_visual_clarity",
+    "label": "high visual clarity",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_bande_dessinee_finish",
+    "label": "polished bande dessinée finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_rendering",
+    "label": "painterly rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "loose_sketch_construction",
+    "label": "loose sketch construction",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chaotic_line_density",
+    "label": "chaotic line density",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "inconsistent_perspective",
+    "label": "inconsistent perspective",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_fake_detail",
+    "label": "decorative fake detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "random_greebling",
+    "label": "random greebling",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "unreadable_micro_detail",
+    "label": "unreadable micro-detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_contour_weight",
+    "label": "excessive contour weight",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_airbrushed_rendering",
+    "label": "soft airbrushed rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_cgi_2",
+    "label": "glossy cgi",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_surfaces",
+    "label": "muddy surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_generic_machinery",
+    "label": "flat generic machinery",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "impossible_mechanical_construction",
+    "label": "impossible mechanical construction",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "contemporary_art_nouveau_illustration",
+    "label": "contemporary art nouveau illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flowing_organic_ornament",
+    "label": "flowing organic ornament",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "integrated_botanical_motifs",
+    "label": "integrated botanical motifs",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "watercolor_and_gouache_textures",
+    "label": "watercolor and gouache textures",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_brushwork",
+    "label": "delicate brushwork",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muted_pastel_palette",
+    "label": "muted pastel palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dreamlike_atmosphere",
+    "label": "dreamlike atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cyberpunk_neon_colors",
+    "label": "cyberpunk neon colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "industrial_geometry",
+    "label": "industrial geometry",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plastic_cgi",
+    "label": "plastic CGI",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_flat_color_anime_illustration",
+    "label": "decorative flat-color anime illustration",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "limited_curated_palette",
+    "label": "limited curated palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dense_organized_ornament",
+    "label": "dense organized ornament",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_dark_linework",
+    "label": "selective dark linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "minimal_cel_shading",
+    "label": "minimal cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_negative_space",
+    "label": "decorative negative space",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "poster_like_composition",
+    "label": "poster-like composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stylized_textile_and_jewelry_motifs",
+    "label": "stylized textile and jewelry motifs",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_volumetric_shading",
+    "label": "soft volumetric shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photographic_skin_texture",
+    "label": "photographic skin texture",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "weak_silhouettes",
+    "label": "weak silhouettes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plain_undecorated_backgrounds",
+    "label": "plain undecorated backgrounds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "disorganized_patterns",
+    "label": "disorganized patterns",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "oversized_costume_shapes",
+    "label": "oversized costume shapes",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dense_baroque_ornament_integrated_into_clothing",
+    "label": "dense baroque ornament integrated into clothing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "japanese_textile_motifs",
+    "label": "Japanese textile motifs",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "gothic_fairytale_atmosphere",
+    "label": "gothic fairytale atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "patterned_negative_space",
+    "label": "patterned negative space",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sparse_decoration",
+    "label": "sparse decoration",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "minimalist_costumes",
+    "label": "minimalist costumes",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_painterly_modeling",
+    "label": "soft painterly modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plain_generic_outfits",
+    "label": "plain generic outfits",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "modern_casual_clothing",
+    "label": "modern casual clothing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "disorganized_ornament",
+    "label": "disorganized ornament",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_decorative_anime_illustration",
+    "label": "refined decorative anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "art_nouveau_floral_arabesques",
+    "label": "art nouveau floral arabesques",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_thin_lineart",
+    "label": "elegant thin lineart",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_vintage_palette",
+    "label": "restrained vintage palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "aged_paper_texture",
+    "label": "aged paper texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ornamental_halos",
+    "label": "ornamental halos",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "filigree",
+    "label": "filigree",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_framing",
+    "label": "decorative framing",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "symmetrical_patterns",
+    "label": "symmetrical patterns",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "thick_comic_outlines",
+    "label": "thick comic outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neon_pop_colors",
+    "label": "neon pop colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bare_minimalist_framing",
+    "label": "bare minimalist framing",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_industrial_geometry",
+    "label": "hard industrial geometry",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "random_asymmetrical_clutter",
+    "label": "random asymmetrical clutter",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_kawaii_illustration_of_clearly_adult_characters",
+    "label": "decorative kawaii illustration of clearly adult characters",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stylized_compact_proportions",
+    "label": "stylized compact proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rounded_expressive_faces",
+    "label": "rounded expressive faces",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_cel_shading",
+    "label": "flat cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "playful_cheerful_gestures",
+    "label": "playful cheerful gestures",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elaborate_decorative_fashion",
+    "label": "elaborate decorative fashion",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_accessories",
+    "label": "elegant accessories",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glamorous_graphic_finish",
+    "label": "glamorous graphic finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "child_characters",
+    "label": "child characters",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "severe_dramatic_mood",
+    "label": "severe dramatic mood",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plain_clothing",
+    "label": "plain clothing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavily_muscular_anatomy",
+    "label": "heavily muscular anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "horror_imagery",
+    "label": "horror imagery",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_minimalism",
+    "label": "sterile minimalism",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "eccentric_decorative_flat_color_illustration_of_clearly_adult_characters",
+    "label": "eccentric decorative flat-color illustration of clearly adult characters",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "super_deformed_stylized_proportions",
+    "label": "super-deformed stylized proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "oversized_heads",
+    "label": "oversized heads",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "minimal_shading",
+    "label": "minimal shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bold_dark_silhouette_masses",
+    "label": "bold dark silhouette masses",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_ornamental_costumes",
+    "label": "exaggerated ornamental costumes",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "playful_expressions",
+    "label": "playful expressions",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exuberant_graphic_ornament",
+    "label": "exuberant graphic ornament",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "naturalistic_body_proportions",
+    "label": "naturalistic body proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plain_costumes",
+    "label": "plain costumes",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neo_japonisme_ornamental_2_5",
+    "label": "neo-japonisme ornamental 2.5",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "contemporary_japanese_decorative_illustration",
+    "label": "contemporary japanese decorative illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_anime_character_design",
+    "label": "refined anime character design",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "asymmetrical_ornamental_composition",
+    "label": "asymmetrical ornamental composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "japanese_woodblock_print_influence",
+    "label": "japanese woodblock print influence",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "traditional_textile_patterns",
+    "label": "traditional textile patterns",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flowing_wave_motifs",
+    "label": "flowing wave motifs",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stylized_botanical_ornaments",
+    "label": "stylized botanical ornaments",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_fan_shapes",
+    "label": "elegant fan shapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_negative_space",
+    "label": "controlled negative space",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harmonious_decorative_rhythm",
+    "label": "harmonious decorative rhythm",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_variable_weight_linework",
+    "label": "refined variable-weight linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "clean_readable_silhouettes",
+    "label": "clean readable silhouettes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_limited_palette",
+    "label": "sophisticated limited palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_graphic_color_masses",
+    "label": "flat graphic color masses",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_pattern_integration",
+    "label": "elegant pattern integration",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_environmental_storytelling",
+    "label": "decorative environmental storytelling",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_contemporary_japonisme",
+    "label": "polished contemporary japonisme",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_anime_background",
+    "label": "generic anime background",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "european_art_nouveau_ornamentation",
+    "label": "european art nouveau ornamentation",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "baroque_overload",
+    "label": "baroque overload",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_floral_clutter",
+    "label": "excessive floral clutter",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "random_japanese_symbols",
+    "label": "random japanese symbols",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chaotic_pattern_placement",
+    "label": "chaotic pattern placement",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "symmetrical_wallpaper_composition",
+    "label": "symmetrical wallpaper composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_realistic_textures",
+    "label": "excessive realistic textures",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "illegible_facial_features",
+    "label": "illegible facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ornamental_chromatic_anime",
+    "label": "ornamental chromatic anime",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "yurari_banri_aesthetic_influence",
+    "label": "Yurari Banri aesthetic influence",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_facial_features",
+    "label": "elegant facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "intricate_ornamental_details",
+    "label": "intricate ornamental details",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_chromatic_contrasts",
+    "label": "rich chromatic contrasts",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_saturated_palette",
+    "label": "sophisticated saturated palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "decorative_graphic_patterns",
+    "label": "decorative graphic patterns",
+    "category": "ornament",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flowing_hair_masses",
+    "label": "flowing hair masses",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_dimensional_shading",
+    "label": "selective dimensional shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "luminous_color_accents",
+    "label": "luminous color accents",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harmonious_color_separation",
+    "label": "harmonious color separation",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "intricate_costume_detailing",
+    "label": "intricate costume detailing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "layered_decorative_composition",
+    "label": "layered decorative composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_anime_rendering",
+    "label": "generic anime rendering",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dull_colors",
+    "label": "dull colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_palette",
+    "label": "muddy palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_western_comic_outlines",
+    "label": "heavy western comic outlines",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_lifeless_shading",
+    "label": "flat lifeless shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chaotic_ornamentation",
+    "label": "chaotic ornamentation",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "poor_silhouette_readability",
+    "label": "poor silhouette readability",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "plastic_textures",
+    "label": "plastic textures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cluttered_facial_details",
+    "label": "cluttered facial details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glamorous_harajuku_street_fashion_anime_illustration",
+    "label": "glamorous Harajuku street-fashion anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vibrant_graffiti_splashes",
+    "label": "vibrant graffiti splashes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "detailed_fashion_accessories",
+    "label": "detailed fashion accessories",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dynamic_graphic_composition",
+    "label": "dynamic graphic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muted_conservative_colors",
+    "label": "muted conservative colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_sepia_treatment",
+    "label": "vintage sepia treatment",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "static_flat_composition",
+    "label": "static flat composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_realism",
+    "label": "painterly realism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "gothic_monochrome",
+    "label": "gothic monochrome",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_studio_backgrounds",
+    "label": "sterile studio backgrounds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "low_saturation",
+    "label": "low saturation",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_semi_realistic_illustration",
+    "label": "cinematic semi-realistic illustration",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_materials",
+    "label": "realistic materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_perspective_and_anatomy",
+    "label": "natural perspective and anatomy",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "believable_environmental_lighting",
+    "label": "believable environmental lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "photographic_depth",
+    "label": "photographic depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selectively_simplified_illustrative_detail",
+    "label": "selectively simplified illustrative detail",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_cartoon_anatomy",
+    "label": "exaggerated cartoon anatomy",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_anime_proportions",
+    "label": "exaggerated anime proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "overprocessed_hdr",
+    "label": "overprocessed HDR",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "artificial_studio_lighting",
+    "label": "artificial studio lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "candid_environmental_portrait_photography",
+    "label": "candid environmental portrait photography",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "unposed_moment",
+    "label": "unposed moment",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "spontaneous_body_language",
+    "label": "spontaneous body language",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "slightly_imperfect_framing",
+    "label": "slightly imperfect framing",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ambient_available_light",
+    "label": "ambient available light",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "stiff_studio_posing",
+    "label": "stiff studio posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "fashion_catalogue_staging",
+    "label": "fashion catalogue staging",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rigid_symmetrical_composition",
+    "label": "rigid symmetrical composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "mannequin_posture",
+    "label": "mannequin posture",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "deliberately_posed_camera_gaze",
+    "label": "deliberately posed camera gaze",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "overpolished_composition",
+    "label": "overpolished composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neo_vintage_glamour_cinematic",
+    "label": "neo-vintage glamour cinematic",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "contemporary_cinematic_glamour",
+    "label": "contemporary cinematic glamour",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "neo_vintage_color_grading",
+    "label": "neo-vintage color grading",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_chiaroscuro",
+    "label": "refined chiaroscuro",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_directional_cinematic_lighting",
+    "label": "soft directional cinematic lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_editorial_composition",
+    "label": "elegant editorial composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_character_presence",
+    "label": "sophisticated character presence",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "believable_skin_and_materials",
+    "label": "believable skin and materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "warm_muted_highlights",
+    "label": "warm muted highlights",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "deep_chromatic_shadows",
+    "label": "deep chromatic shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "selective_color_accents",
+    "label": "selective color accents",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_analog_film_grain",
+    "label": "subtle analog film grain",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "layered_composition",
+    "label": "layered composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "controlled_bloom",
+    "label": "controlled bloom",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_cinematic_finish",
+    "label": "polished cinematic finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "modern_glamour_with_vintage_sensibility",
+    "label": "modern glamour with vintage sensibility",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "pure_photorealism",
+    "label": "pure photorealism",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_retro_filter",
+    "label": "generic retro filter",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_sepia",
+    "label": "heavy sepia",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "washed_out_vintage_look",
+    "label": "washed out vintage look",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_film_damage",
+    "label": "excessive film damage",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "strong_scratches",
+    "label": "strong scratches",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "kitsch_pin_up_aesthetic",
+    "label": "kitsch pin-up aesthetic",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_studio_lighting",
+    "label": "flat studio lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_modern_commercial_look",
+    "label": "glossy modern commercial look",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_digital_finish",
+    "label": "sterile digital finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "poetic_atmospheric_glamour",
+    "label": "poetic atmospheric glamour",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cinematic_fine_art_portrait",
+    "label": "cinematic fine art portrait",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "poetic_photographic_atmosphere",
+    "label": "poetic photographic atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_illustrative_glamour",
+    "label": "refined illustrative glamour",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_facial_modeling",
+    "label": "delicate facial modeling",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_intimate_gaze",
+    "label": "expressive intimate gaze",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_directional_natural_light",
+    "label": "soft directional natural light",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atmospheric_haze",
+    "label": "atmospheric haze",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_backlighting",
+    "label": "delicate backlighting",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "luminous_skin",
+    "label": "luminous skin",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_analog_texture",
+    "label": "subtle analog texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_muted_color_palette",
+    "label": "refined muted color palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_environmental_depth",
+    "label": "soft environmental depth",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "painterly_photographic_transitions",
+    "label": "painterly photographic transitions",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_narrative_composition",
+    "label": "elegant narrative composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "quiet_emotional_storytelling",
+    "label": "quiet emotional storytelling",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_spontaneous_gesture",
+    "label": "natural spontaneous gesture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sophisticated_editorial_finish",
+    "label": "sophisticated editorial finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "harsh_commercial_beauty_lighting",
+    "label": "harsh commercial beauty lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_glamour_retouching",
+    "label": "excessive glamour retouching",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "theatrical_fashion_posing",
+    "label": "theatrical fashion posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "artificial_fog",
+    "label": "artificial fog",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "muddy_facial_features",
+    "label": "muddy facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_background",
+    "label": "sterile background",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_stock_photography",
+    "label": "generic stock photography",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atmospheric_natural_portrait_photography",
+    "label": "atmospheric natural portrait photography",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "poetic_environmental_portrait",
+    "label": "poetic environmental portrait",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "authentic_adult_facial_features",
+    "label": "authentic adult facial features",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_skin_texture",
+    "label": "natural skin texture",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_available_light",
+    "label": "soft available light",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_directional_illumination",
+    "label": "subtle directional illumination",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "environmental_framing",
+    "label": "environmental framing",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "organic_foreground_elements",
+    "label": "organic foreground elements",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "delicate_natural_shadows",
+    "label": "delicate natural shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "intimate_expression",
+    "label": "intimate expression",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "unposed_body_language",
+    "label": "unposed body language",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "shallow_depth_of_field",
+    "label": "shallow depth of field",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_background_separation",
+    "label": "soft background separation",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "restrained_color_grading",
+    "label": "restrained color grading",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "natural_cinematic_composition",
+    "label": "natural cinematic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "quiet_emotional_atmosphere",
+    "label": "quiet emotional atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "realistic_photographic_materials",
+    "label": "realistic photographic materials",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "subtle_film_grain",
+    "label": "subtle film grain",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "elegant_fine_art_portrait",
+    "label": "elegant fine art portrait",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "anime_illustration",
+    "label": "anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "comic_linework",
+    "label": "comic linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cel_shading",
+    "label": "cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_beauty_retouching",
+    "label": "excessive beauty retouching",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "hard_fashion_flash",
+    "label": "hard fashion flash",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "extreme_saturation",
+    "label": "extreme saturation",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_hdr",
+    "label": "heavy HDR",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "exaggerated_facial_proportions",
+    "label": "exaggerated facial proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "theatrical_posing",
+    "label": "theatrical posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "artificial_bokeh",
+    "label": "artificial bokeh",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "oversharpening",
+    "label": "oversharpening",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_commercial_portrait",
+    "label": "sterile commercial portrait",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cluttered_background",
+    "label": "cluttered background",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "unnatural_skin_colors",
+    "label": "unnatural skin colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "1990s_dark_fantasy_anime_illustration",
+    "label": "1990s dark fantasy anime illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "gothic_western_atmosphere",
+    "label": "gothic western atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "traditional_hand_drawn_cel_animation_aesthetic",
+    "label": "traditional hand-drawn cel animation aesthetic",
+    "category": "medium",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "visible_anime_linework",
+    "label": "visible anime linework",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "large_solid_black_shadow_masses",
+    "label": "large solid black shadow masses",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sparse_cel_shading",
+    "label": "sparse cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "limited_palette",
+    "label": "limited palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vintage_hand_painted_backgrounds",
+    "label": "vintage hand-painted backgrounds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_contemporary_digital_anime",
+    "label": "glossy contemporary digital anime",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "soft_airbrushed_characters",
+    "label": "soft airbrushed characters",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "smooth_cgi_shading",
+    "label": "smooth CGI shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "pastel_kawaii_treatment",
+    "label": "pastel kawaii treatment",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "1970s_1980s_science_fiction_cover_illustration",
+    "label": "1970s-1980s science fiction cover illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "traditional_painted_textures",
+    "label": "traditional painted textures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "monumental_scale",
+    "label": "monumental scale",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "analog_futurist_designs",
+    "label": "analog futurist designs",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dramatic_composition",
+    "label": "dramatic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sleek_contemporary_sci_fi_design",
+    "label": "sleek contemporary sci-fi design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_anime_cel_shading",
+    "label": "flat anime cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "minimalist_design",
+    "label": "minimalist design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_3d_surfaces",
+    "label": "sterile 3D surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "contemporary_interface_graphics",
+    "label": "contemporary interface graphics",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atomic_pulp_glamour_2_5",
+    "label": "atomic pulp glamour 2.5",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atomic_age_pulp_illustration",
+    "label": "atomic age pulp illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "retro_futuristic_glamour",
+    "label": "retro-futuristic glamour",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "1950s_science_fiction_cover_art",
+    "label": "1950s science fiction cover art",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "refined_adult_character_design",
+    "label": "refined adult character design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dynamic_pulp_composition",
+    "label": "dynamic pulp composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "bold_illustrative_contours",
+    "label": "bold illustrative contours",
+    "category": "linework",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "rich_dimensional_graphic_shadows",
+    "label": "rich dimensional graphic shadows",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "saturated_vintage_color_palette",
+    "label": "saturated vintage color palette",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dramatic_cinematic_lighting",
+    "label": "dramatic cinematic lighting",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "analog_science_fiction_machinery",
+    "label": "analog science fiction machinery",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chrome_details",
+    "label": "chrome details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "retro_rockets",
+    "label": "retro rockets",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "atomic_age_architecture",
+    "label": "atomic age architecture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "expressive_heroic_posing",
+    "label": "expressive heroic posing",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "polished_vintage_print_texture",
+    "label": "polished vintage print texture",
+    "category": "texture",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "strong_silhouette_readability",
+    "label": "strong silhouette readability",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "theatrical_visual_storytelling",
+    "label": "theatrical visual storytelling",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glamorous_pulp_magazine_finish",
+    "label": "glamorous pulp magazine finish",
+    "category": "finish",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_modern_cgi",
+    "label": "glossy modern CGI",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "generic_cyberpunk",
+    "label": "generic cyberpunk",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "contemporary_futuristic_technology",
+    "label": "contemporary futuristic technology",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sterile_science_fiction_design",
+    "label": "sterile science fiction design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "excessive_neon",
+    "label": "excessive neon",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "childish_cartoon_proportions",
+    "label": "childish cartoon proportions",
+    "category": "stylization",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "random_mechanical_details",
+    "label": "random mechanical details",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "chaotic_composition",
+    "label": "chaotic composition",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "heavy_painterly_abstraction",
+    "label": "heavy painterly abstraction",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "flat_lifeless_cel_shading",
+    "label": "flat lifeless cel shading",
+    "category": "shading",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "illegible_silhouettes",
+    "label": "illegible silhouettes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "kitsch_overload",
+    "label": "kitsch overload",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "monumental_mythic_surrealist_illustration",
+    "label": "monumental mythic surrealist illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "colossal_symbolic_architecture",
+    "label": "colossal symbolic architecture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "sacred_geometry",
+    "label": "sacred geometry",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "occult_ceremonial_atmosphere",
+    "label": "occult ceremonial atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "tiny_human_figures_for_scale",
+    "label": "tiny human figures for scale",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "black_stone",
+    "label": "black stone",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "drifting_smoke",
+    "label": "drifting smoke",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "firelight",
+    "label": "firelight",
+    "category": "light",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cute_fantasy",
+    "label": "cute fantasy",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cheerful_bright_colors",
+    "label": "cheerful bright colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "mundane_architecture",
+    "label": "mundane architecture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "close_up_portrait_framing",
+    "label": "close-up portrait framing",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "small_scale_surroundings",
+    "label": "small-scale surroundings",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "casual_modern_settings",
+    "label": "casual modern settings",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_sci_fi_surfaces",
+    "label": "glossy sci-fi surfaces",
+    "category": "rendering",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "whimsical_comedy",
+    "label": "whimsical comedy",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "monumental_surrealist_science_fiction_illustration",
+    "label": "monumental surrealist science fiction illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "colossal_alien_structures",
+    "label": "colossal alien structures",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "1970s_painted_cover_aesthetic",
+    "label": "1970s painted cover aesthetic",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vast_barren_landscapes",
+    "label": "vast barren landscapes",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "impossible_machinery",
+    "label": "impossible machinery",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "tiny_human_silhouettes_for_scale",
+    "label": "tiny human silhouettes for scale",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "analog_futurism",
+    "label": "analog futurism",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cosmic_mystery",
+    "label": "cosmic mystery",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cyberpunk_cities",
+    "label": "cyberpunk cities",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cute_anime_treatment",
+    "label": "cute anime treatment",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "corporate_futurism",
+    "label": "corporate futurism",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "mundane_technology",
+    "label": "mundane technology",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "monumental_metaphysical_surrealist_illustration",
+    "label": "monumental metaphysical surrealist illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "colossal_classical_architecture",
+    "label": "colossal classical architecture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "impossible_perspectives",
+    "label": "impossible perspectives",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "vast_empty_plazas",
+    "label": "vast empty plazas",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "enormous_statues",
+    "label": "enormous statues",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dreamlike_stillness",
+    "label": "dreamlike stillness",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "busy_crowds",
+    "label": "busy crowds",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "modern_cityscapes",
+    "label": "modern cityscapes",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cozy_domestic_settings",
+    "label": "cozy domestic settings",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "ordinary_architectural_scale",
+    "label": "ordinary architectural scale",
+    "category": "composition",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "comic_action",
+    "label": "comic action",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "monumental_surrealist_retro_science_fiction_illustration",
+    "label": "monumental surrealist retro science fiction illustration",
+    "category": "language",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "colossal_sacred_machinery",
+    "label": "colossal sacred machinery",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "occult_technology",
+    "label": "occult technology",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "alien_ceremonial_architecture",
+    "label": "alien ceremonial architecture",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "dark_ritual_atmosphere",
+    "label": "dark ritual atmosphere",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cosmic_dread",
+    "label": "cosmic dread",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "analog_futurist_design",
+    "label": "analog futurist design",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "mundane_machinery",
+    "label": "mundane machinery",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "glossy_corporate_futurism",
+    "label": "glossy corporate futurism",
+    "category": "other",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "cheerful_colors",
+    "label": "cheerful colors",
+    "category": "color",
+    "aliases": [],
+    "classification": "provisional"
+  },
+  {
+    "id": "casual_everyday_settings",
+    "label": "casual everyday settings",
+    "category": "content",
+    "aliases": [],
+    "classification": "provisional"
+  }
+]

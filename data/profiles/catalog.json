@@ -1,0 +1,32 @@
+[
+  {
+    "id": "perchance",
+    "label": "Perchance",
+    "format": "tags",
+    "negative": "separate",
+    "dedicated": {}
+  },
+  {
+    "id": "illustrious",
+    "label": "Illustrious / Forge",
+    "format": "tags",
+    "negative": "separate",
+    "dedicated": {}
+  },
+  {
+    "id": "krea2",
+    "label": "Krea2",
+    "format": "natural",
+    "negative": "omit",
+    "dedicated": {},
+    "exclusionMappings": {}
+  },
+  {
+    "id": "universal",
+    "label": "Universal",
+    "format": "natural",
+    "negative": "omit",
+    "dedicated": {},
+    "exclusionMappings": {}
+  }
+]

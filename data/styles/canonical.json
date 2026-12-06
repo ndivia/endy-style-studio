@@ -1,0 +1,2664 @@
+[
+  {
+    "id": "anime_glamour_cinematic",
+    "legacyId": "anime-glamour-cinematic",
+    "name": "Anime Glamour Cinematic",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "cinematic",
+      "anime_glamour"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Cinematic",
+      "Anime glamour"
+    ],
+    "positive": [
+      "glamorous_anime_illustration",
+      "refined_anime_features",
+      "selective_realistic_modeling",
+      "rich_tonal_shading",
+      "cinematic_lighting",
+      "atmospheric_depth",
+      "polished_illustrative_finish"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "flat_lighting",
+      "washed_out_colors",
+      "muddy_shading",
+      "crude_lineart",
+      "chibi_proportions",
+      "blurred_facial_details"
+    ],
+    "preview": "assets/style-previews/anime_glamour_cinematic.webp"
+  },
+  {
+    "id": "atmospheric_glamour_anime",
+    "legacyId": "atmospheric-glamour-anime",
+    "name": "Atmospheric Glamour Anime",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "cinematic",
+      "anime_glamour"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Cinematic",
+      "Anime glamour"
+    ],
+    "positive": [
+      "glamorous_anime_illustration",
+      "refined_anime_features",
+      "soft_painterly_shading",
+      "selective_realistic_modeling",
+      "rich_tonal_colors",
+      "diffused_cinematic_light",
+      "atmospheric_depth"
+    ],
+    "negative": [
+      "harsh_flat_lighting",
+      "excessive_sharpening",
+      "flat_backgrounds",
+      "sterile_studio_lighting",
+      "heavy_black_outlines",
+      "uniformly_hard_cel_shading",
+      "photorealistic_rendering",
+      "oversaturated_colors"
+    ],
+    "preview": "assets/style-previews/atmospheric_glamour_anime.webp"
+  },
+  {
+    "id": "anime_glamour_candid",
+    "legacyId": "anime-glamour-candid",
+    "name": "Anime Glamour Candid",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "cinematic",
+      "anime_glamour"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Cinematic",
+      "Anime glamour"
+    ],
+    "positive": [
+      "glamorous_anime_illustration",
+      "refined_anime_features",
+      "candid_moment",
+      "spontaneous_pose",
+      "natural_gestures",
+      "selective_realistic_modeling",
+      "rich_tonal_shading",
+      "cinematic_lighting"
+    ],
+    "negative": [
+      "stiff_mannequin_poses",
+      "rigid_symmetrical_staging",
+      "exaggerated_expressions",
+      "flat_lighting",
+      "chibi_proportions",
+      "photorealistic_rendering"
+    ],
+    "preview": "assets/style-previews/anime_glamour_candid.webp"
+  },
+  {
+    "id": "vintage_cinematic_anime_realism",
+    "legacyId": "vintage-cinematic-anime-realism",
+    "name": "Vintage Cinematic Anime Realism",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "cinematic",
+      "anime_glamour"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Cinematic",
+      "Anime glamour"
+    ],
+    "positive": [
+      "vintage_cinematic_anime_illustration",
+      "subtle_anime_features",
+      "selective_realistic_modeling",
+      "naturally_shaded_skin",
+      "analog_color_grading",
+      "fine_film_grain",
+      "cinematic_lighting",
+      "nostalgic_atmosphere"
+    ],
+    "negative": [
+      "glossy_contemporary_digital_finish",
+      "neon_cyberpunk_palette",
+      "uniformly_flat_cel_shading",
+      "plastic_skin",
+      "excessive_sharpening",
+      "photorealistic_rendering",
+      "sterile_studio_lighting"
+    ],
+    "preview": "assets/style-previews/vintage_cinematic_anime_realism.webp"
+  },
+  {
+    "id": "anime_faithful",
+    "legacyId": "anime-faithful",
+    "name": "Anime Faithful",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "cinematic",
+      "anime_glamour"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Cinematic",
+      "Anime glamour"
+    ],
+    "positive": [
+      "restrained_anime_illustration",
+      "natural_proportions",
+      "subtle_anime_facial_features",
+      "natural_lighting",
+      "selective_realistic_modeling",
+      "photographic_framing",
+      "understated_stylization"
+    ],
+    "negative": [
+      "exaggerated_anatomy",
+      "chibi_proportions",
+      "photorealistic_facial_rendering",
+      "excessive_stylization",
+      "distorted_facial_features",
+      "muddy_painterly_distortion"
+    ],
+    "preview": "assets/style-previews/anime_faithful.webp"
+  },
+  {
+    "id": "velvet_coquette_anime_25_soft_real_polish",
+    "legacyId": "velvet-coquette-anime-25-soft-real-polish",
+    "name": "Velvet Coquette Anime 2.5 — Soft Real Polish",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "anime_glamour",
+      "coquette",
+      "2_5d"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Anime glamour",
+      "Coquette",
+      "2.5D"
+    ],
+    "positive": [
+      "velvet_coquette_anime_2_5",
+      "soft_real_polish",
+      "refined_adult_anime_character_design",
+      "elegant_feminine_features",
+      "delicate_variable_weight_linework",
+      "clean_graphic_silhouette",
+      "velvety_luminous_skin",
+      "soft_realistic_facial_modeling",
+      "selective_2_5d_shading",
+      "subtle_tonal_gradients",
+      "refined_fabric_textures",
+      "delicate_lace",
+      "satin_ribbons",
+      "elegant_bows",
+      "sophisticated_coquette_fashion",
+      "soft_directional_lighting",
+      "rich_controlled_colors",
+      "polished_anime_illustration",
+      "subtle_glamour",
+      "natural_adult_anatomy"
+    ],
+    "negative": [
+      "photorealism",
+      "childish_proportions",
+      "chibi",
+      "exaggerated_doll_face",
+      "plastic_skin",
+      "excessive_airbrushing",
+      "heavy_black_outlines",
+      "hard_cel_only_shading",
+      "flat_lifeless_rendering",
+      "excessive_gloss",
+      "overly_saturated_colors",
+      "cluttered_accessories",
+      "exaggerated_anatomy",
+      "muddy_gradients",
+      "glossy_cgi",
+      "generic_fashion_photography"
+    ],
+    "preview": "assets/style-previews/velvet_coquette_anime_25_soft_real_polish.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "cinematic_editorial_anime_25_crisp_glamour_realism",
+    "legacyId": "cinematic-editorial-anime-25-crisp-glamour-realism",
+    "name": "Cinematic Editorial Anime 2.5 — Crisp Glamour Realism",
+    "revision": 1,
+    "familyIds": [
+      "anime_cinematic_glamour",
+      "cinematic",
+      "anime_glamour",
+      "editorial"
+    ],
+    "category": "Anime · Cinematic & Glamour",
+    "labels": [
+      "Cinematic",
+      "Anime glamour",
+      "Editorial"
+    ],
+    "positive": [
+      "cinematic_editorial_anime_2_5",
+      "crisp_glamour_realism",
+      "refined_adult_anime_character_design",
+      "preserved_anime_facial_identity",
+      "crisp_refined_anime_linework",
+      "controlled_variable_line_weight",
+      "clean_silhouette_contours",
+      "rich_dimensional_cel_shading",
+      "selective_photographic_realism",
+      "realistic_skin_and_fabric_materials",
+      "natural_adult_anatomy",
+      "sophisticated_glamour_posing",
+      "candid_editorial_gestures",
+      "cinematic_editorial_lighting",
+      "controlled_chromatic_contrast",
+      "realistic_environmental_depth",
+      "photographic_composition",
+      "atmospheric_perspective",
+      "polished_anime_rendering",
+      "rich_shades",
+      "refined_facial_modeling",
+      "sharp_selective_details"
+    ],
+    "negative": [
+      "full_photorealism",
+      "westernized_anime_face",
+      "generic_fashion_photography",
+      "heavy_american_comic_outlines",
+      "flat_cel_only_shading",
+      "excessive_airbrushing",
+      "plastic_skin",
+      "glossy_cgi",
+      "exaggerated_fashion_anatomy",
+      "distorted_proportions",
+      "excessive_bloom",
+      "artificial_glamour_lighting",
+      "muddy_gradients",
+      "soft_blurry_linework",
+      "excessive_painterly_rendering",
+      "oversaturated_skin",
+      "stiff_posing",
+      "cluttered_composition"
+    ],
+    "preview": "assets/style-previews/cinematic_editorial_anime_25_crisp_glamour_realism.webp",
+    "formulaStatus": "reconstructed-positive-core-defined"
+  },
+  {
+    "id": "painterly_anime",
+    "legacyId": "painterly-anime",
+    "name": "Painterly Anime",
+    "revision": 1,
+    "familyIds": [
+      "anime_painterly_atmospheric",
+      "painterly",
+      "soft_atmosphere"
+    ],
+    "category": "Anime · Painterly & Atmospheric",
+    "labels": [
+      "Painterly",
+      "Soft atmosphere"
+    ],
+    "positive": [
+      "painterly_anime_illustration",
+      "recognizable_anime_features",
+      "soft_expressive_brushwork",
+      "subtle_oil_paint_texture",
+      "rich_tonal_transitions",
+      "softly_modeled_forms"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "heavy_comic_outlines",
+      "uniformly_flat_colors",
+      "harsh_cel_boundaries",
+      "flat_vector_rendering",
+      "excessive_sharpening",
+      "plastic_skin"
+    ],
+    "preview": "assets/style-previews/painterly_anime.webp"
+  },
+  {
+    "id": "cinematic_painterly_anime_standard",
+    "legacyId": "cinematic-painterly-anime-standard",
+    "name": "Cinematic Painterly Anime — Standard",
+    "revision": 1,
+    "familyIds": [
+      "anime_painterly_atmospheric",
+      "painterly",
+      "soft_atmosphere"
+    ],
+    "category": "Anime · Painterly & Atmospheric",
+    "labels": [
+      "Painterly",
+      "Soft atmosphere"
+    ],
+    "positive": [
+      "cinematic_painterly_anime_illustration",
+      "rich_brushwork",
+      "selective_realistic_modeling",
+      "soft_cel_shading",
+      "volumetric_lighting",
+      "dramatic_color_grading",
+      "atmospheric_depth"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "heavy_comic_inking",
+      "uniformly_flat_vector_colors",
+      "weak_lighting",
+      "muddy_brushwork",
+      "plastic_materials"
+    ],
+    "preview": "assets/style-previews/cinematic_painterly_anime_standard.webp"
+  },
+  {
+    "id": "cinematic_painterly_anime_gouache_soft_cel",
+    "legacyId": "cinematic-painterly-anime-gouache-soft-cel",
+    "name": "Cinematic Painterly Anime — Gouache / Soft Cel",
+    "revision": 1,
+    "familyIds": [
+      "anime_painterly_atmospheric",
+      "painterly",
+      "soft_atmosphere"
+    ],
+    "category": "Anime · Painterly & Atmospheric",
+    "labels": [
+      "Painterly",
+      "Soft atmosphere"
+    ],
+    "positive": [
+      "painterly_anime_illustration",
+      "matte_gouache_texture",
+      "soft_edged_graphic_shadow_shapes",
+      "refined_anime_features",
+      "selective_realistic_modeling",
+      "muted_rich_palette",
+      "warm_light",
+      "atmospheric_depth"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "glossy_plastic_skin",
+      "heavy_black_outlines",
+      "uniformly_hard_cel_boundaries",
+      "neon_saturation",
+      "textureless_airbrush_rendering",
+      "sterile_cgi",
+      "excessive_volumetric_glow"
+    ],
+    "preview": "assets/style-previews/cinematic_painterly_anime_gouache_soft_cel.webp"
+  },
+  {
+    "id": "romantic_painterly_anime",
+    "legacyId": "romantic-painterly-anime",
+    "name": "Romantic Painterly Anime",
+    "revision": 1,
+    "familyIds": [
+      "anime_painterly_atmospheric",
+      "painterly",
+      "soft_atmosphere"
+    ],
+    "category": "Anime · Painterly & Atmospheric",
+    "labels": [
+      "Painterly",
+      "Soft atmosphere"
+    ],
+    "positive": [
+      "romantic_anime_illustration",
+      "delicate_painterly_brushwork",
+      "softly_modeled_forms",
+      "luminous_natural_light",
+      "subtle_rich_colors",
+      "dreamy_atmosphere",
+      "refined_anime_features"
+    ],
+    "negative": [
+      "harsh_contrast",
+      "heavy_black_shadow_masses",
+      "neon_palette",
+      "hard_cel_boundaries",
+      "gritty_textures",
+      "aggressive_comic_inking",
+      "photorealistic_rendering",
+      "cold_sterile_lighting"
+    ],
+    "preview": "assets/style-previews/romantic_painterly_anime.webp"
+  },
+  {
+    "id": "atmospheric_anime",
+    "legacyId": "atmospheric-anime",
+    "name": "Atmospheric Anime",
+    "revision": 1,
+    "familyIds": [
+      "anime_painterly_atmospheric",
+      "painterly",
+      "soft_atmosphere"
+    ],
+    "category": "Anime · Painterly & Atmospheric",
+    "labels": [
+      "Painterly",
+      "Soft atmosphere"
+    ],
+    "positive": [
+      "atmospheric_anime_illustration",
+      "soft_painterly_shading",
+      "natural_light",
+      "subtle_depth",
+      "environment_led_composition",
+      "quiet_mood"
+    ],
+    "negative": [
+      "flat_backgrounds",
+      "sterile_studio_lighting",
+      "heavy_outlines",
+      "hard_cel_shadows",
+      "oversaturated_colors",
+      "photorealistic_rendering",
+      "aggressive_contrast",
+      "uniformly_dense_detail"
+    ],
+    "preview": "assets/style-previews/atmospheric_anime.webp"
+  },
+  {
+    "id": "graphic_glam_2_5_standard",
+    "legacyId": "graphic-glam-2-5-standard",
+    "name": "Graphic Glam 2.5 — Standard",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "glamorous_anime_comic_illustration",
+      "bold_outlines",
+      "clean_shapes",
+      "strong_silhouette",
+      "saturated_local_colors",
+      "graphic_cel_shading",
+      "selective_dimensional_modeling",
+      "controlled_directional_lighting",
+      "polished_graphic_finish"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "diffuse_painterly_blending",
+      "weak_outlines",
+      "muddy_colors",
+      "uniform_airbrush_shading",
+      "chibi_proportions",
+      "rough_sketch_lines",
+      "low_contrast"
+    ],
+    "preview": "assets/style-previews/graphic_glam_2_5_standard.webp"
+  },
+  {
+    "id": "graphic_glam_2_5_hard",
+    "legacyId": "graphic-glam-2-5-hard",
+    "name": "Graphic Glam 2.5 — Hard",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "glamorous_comic_illustration",
+      "thick_bold_outlines",
+      "sharply_defined_shapes",
+      "saturated_local_colors",
+      "hard_edged_cel_shadows",
+      "minimal_gradients",
+      "selective_dimensional_volume",
+      "strong_silhouette",
+      "high_graphic_contrast"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "diffuse_realistic_shading",
+      "painterly_blending",
+      "faint_outlines",
+      "washed_out_colors",
+      "excessive_gradients",
+      "airbrushed_skin"
+    ],
+    "preview": "assets/style-previews/graphic_glam_2_5_hard.webp"
+  },
+  {
+    "id": "graphic_glam_2_5_retro_pop_hard",
+    "legacyId": "graphic-glam-2-5-retro-pop-hard",
+    "name": "Graphic Glam 2.5 — Retro Pop Hard",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "glamorous_retro_pop_comic_illustration",
+      "heavy_black_outlines",
+      "saturated_retro_palette",
+      "hard_edged_cel_shadows",
+      "selective_facial_volume",
+      "vintage_print_texture",
+      "subtle_halftone_grain"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "sterile_digital_surfaces",
+      "soft_airbrush_shading",
+      "muted_colors",
+      "weak_outlines",
+      "gradient_dominated_shading",
+      "painterly_brushwork",
+      "glossy_cgi"
+    ],
+    "preview": "assets/style-previews/graphic_glam_2_5_retro_pop_hard.webp"
+  },
+  {
+    "id": "graphic_glam_2_5_soft_real_polish",
+    "legacyId": "graphic-glam-2-5-soft-real-polish",
+    "name": "Graphic Glam 2.5 — Soft Real Polish",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "polished_anime_comic_illustration",
+      "refined_visible_outlines",
+      "selective_dimensional_modeling",
+      "softly_modeled_realistic_forms",
+      "subtle_gradients",
+      "natural_facial_planes",
+      "luminous_skin_shading",
+      "controlled_cinematic_lighting",
+      "clear_graphic_separation"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "heavy_black_outlines",
+      "uniformly_flat_cel_shading",
+      "blurred_painterly_edges",
+      "plastic_skin",
+      "excessive_airbrushing",
+      "chibi_proportions",
+      "weak_contour_definition"
+    ],
+    "preview": "assets/style-previews/graphic_glam_2_5_soft_real_polish.webp"
+  },
+  {
+    "id": "graphic_glam_2_5_soft_real_polish_anime_accent",
+    "legacyId": "graphic-glam-2-5-soft-real-polish-anime-accent",
+    "name": "Graphic Glam 2.5 — Soft Real Polish + Anime Accent",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "polished_semi_realistic_illustration_with_subtle_anime_facial_stylization",
+      "refined_facial_planes",
+      "soft_luminous_skin",
+      "clear_graphic_separation",
+      "expressive_illustrated_hair",
+      "rich_cinematic_shading",
+      "controlled_fine_linework"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "exaggerated_anime_facial_proportions",
+      "heavy_black_inking",
+      "uniformly_flat_cel_shading",
+      "diffuse_airbrushing",
+      "painterly_blur",
+      "chibi_features",
+      "muddy_color_separation"
+    ],
+    "preview": "assets/style-previews/graphic_glam_2_5_soft_real_polish_anime_accent.webp"
+  },
+  {
+    "id": "graphic_glam_2_5_illustrated_real_polish",
+    "legacyId": "graphic-glam-2-5-illustrated-real-polish",
+    "name": "Graphic Glam 2.5 — Illustrated Real Polish",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "polished_semi_realistic_graphic_illustration",
+      "realistic_anatomy",
+      "refined_facial_modeling",
+      "softly_modeled_skin_volume",
+      "controlled_linework",
+      "sculpted_hair_masses",
+      "rich_tonal_shading",
+      "cinematic_lighting_and_depth"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "exaggerated_anime_facial_proportions",
+      "uniformly_flat_forms",
+      "muddy_painterly_blending",
+      "plastic_skin",
+      "excessive_airbrushing",
+      "distorted_anatomy",
+      "excessive_hatching"
+    ],
+    "preview": "assets/style-previews/graphic_glam_2_5_illustrated_real_polish.webp"
+  },
+  {
+    "id": "graphic_glamour_cvhc_selective_realism",
+    "legacyId": "graphic-glamour-cvhc-selective-realism",
+    "name": "Graphic Glamour + Cinematic Volumetric Hard Cel + Selective Realism",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D"
+    ],
+    "positive": [
+      "glamorous_anime_comic_illustration",
+      "defined_anime_character_shapes",
+      "dominant_hard_edged_cel_shadows",
+      "selective_realistic_modeling_within_lit_areas",
+      "crisp_linework",
+      "rich_local_colors",
+      "deep_graphic_shadows",
+      "cinematic_volumetric_light",
+      "rim_lighting",
+      "atmospheric_depth"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "diffuse_airbrushed_shading",
+      "weak_linework",
+      "uniformly_flat_lighting",
+      "muddy_shadow_boundaries",
+      "excessive_painterly_blending",
+      "plastic_skin",
+      "low_contrast"
+    ],
+    "preview": "assets/style-previews/graphic_glamour_cvhc_selective_realism.webp"
+  },
+  {
+    "id": "vintage_american_glamour_25",
+    "legacyId": "vintage-american-glamour-25",
+    "name": "Vintage American Glamour 2.5",
+    "revision": 1,
+    "familyIds": [
+      "graphic_glam_2_5d",
+      "graphic",
+      "2_5d",
+      "vintage_glamour"
+    ],
+    "category": "Graphic Glam · 2.5D",
+    "labels": [
+      "Graphic",
+      "2.5D",
+      "Vintage glamour"
+    ],
+    "positive": [
+      "vintage_american_glamour_2_5",
+      "classic_american_glamour_illustration",
+      "mid_century_editorial_illustration",
+      "elegant_adult_feminine_character_design",
+      "refined_vintage_beauty",
+      "polished_illustrative_linework",
+      "selective_2_5d_modeling",
+      "soft_dimensional_skin_shading",
+      "natural_anatomy",
+      "sophisticated_vintage_color_palette",
+      "warm_studio_highlights",
+      "gentle_chiaroscuro",
+      "elegant_fashion_illustration",
+      "refined_fabric_rendering",
+      "subtle_analog_print_texture",
+      "expressive_natural_posing",
+      "polished_painterly_graphic_finish",
+      "classic_magazine_illustration_aesthetic",
+      "cinematic_glamour_composition"
+    ],
+    "negative": [
+      "photorealism",
+      "generic_anime_cel_shading",
+      "exaggerated_pin_up_caricature",
+      "childish_proportions",
+      "plastic_skin",
+      "glossy_cgi",
+      "excessive_airbrushing",
+      "neon_cyberpunk_colors",
+      "extreme_anatomical_exaggeration",
+      "heavy_comic_outlines",
+      "flat_vector_rendering",
+      "muddy_vintage_colors",
+      "excessive_sepia",
+      "distressed_grunge_texture",
+      "excessive_painterly_abstraction",
+      "modern_sterile_commercial_photography"
+    ],
+    "preview": "assets/style-previews/vintage_american_glamour_25.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "cinematic_volumetric_hard_cel",
+    "legacyId": "cinematic-volumetric-hard-cel",
+    "name": "Cinematic Volumetric Hard Cel",
+    "revision": 1,
+    "familyIds": [
+      "anime_cel_hybrid_rendering",
+      "cel_shading",
+      "hybrid_rendering"
+    ],
+    "category": "Anime · Cel & Hybrid Rendering",
+    "labels": [
+      "Cel shading",
+      "Hybrid rendering"
+    ],
+    "positive": [
+      "anime_character_design",
+      "hard_edged_cel_shadow_shapes",
+      "selective_soft_gradients_within_lit_areas",
+      "deep_graphic_shadows",
+      "strong_rim_light_and_backlight",
+      "volumetric_glow",
+      "restrained_haze_and_bloom",
+      "atmospheric_depth",
+      "rich_cinematic_color_grading"
+    ],
+    "negative": [
+      "photorealistic_character_rendering",
+      "uniform_airbrush_shading",
+      "painterly_blending",
+      "flat_lighting",
+      "weak_shadow_structure",
+      "excessive_gradients",
+      "washed_out_contrast",
+      "muddy_shadow_boundaries"
+    ],
+    "preview": "assets/style-previews/cinematic_volumetric_hard_cel.webp"
+  },
+  {
+    "id": "graphic_anime_pop_2_5",
+    "legacyId": "graphic-anime-pop-2-5",
+    "name": "Graphic Anime Pop 2.5",
+    "revision": 1,
+    "familyIds": [
+      "anime_cel_hybrid_rendering",
+      "cel_shading",
+      "hybrid_rendering"
+    ],
+    "category": "Anime · Cel & Hybrid Rendering",
+    "labels": [
+      "Cel shading",
+      "Hybrid rendering"
+    ],
+    "positive": [
+      "graphic_anime_comic_illustration",
+      "bold_black_lineart_with_varied_line_weight",
+      "crisp_contours",
+      "large_readable_shapes",
+      "separated_hair_locks",
+      "hard_cel_shading",
+      "selective_soft_tonal_transitions",
+      "controlled_local_colors",
+      "crisp_shadow_boundaries",
+      "selective_glossy_highlights",
+      "expressive_anime_eyes",
+      "clean_stylized_anatomy",
+      "saturated_palette",
+      "strong_silhouette"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "painterly_blending",
+      "uniform_airbrush_shading",
+      "weak_lineart",
+      "muddy_shapes",
+      "excessive_gradients",
+      "blurred_shadow_boundaries",
+      "washed_out_colors",
+      "sketchy_contours"
+    ],
+    "preview": "assets/style-previews/graphic_anime_pop_2_5.webp"
+  },
+  {
+    "id": "velvet_cel_2_5",
+    "legacyId": "velvet-cel-2-5",
+    "name": "Velvet Cel 2.5",
+    "revision": 1,
+    "familyIds": [
+      "anime_cel_hybrid_rendering",
+      "cel_shading",
+      "hybrid_rendering"
+    ],
+    "category": "Anime · Cel & Hybrid Rendering",
+    "labels": [
+      "Cel shading",
+      "Hybrid rendering"
+    ],
+    "positive": [
+      "refined_adult_anime_illustration",
+      "crisp_graphic_cel_shadows",
+      "soft_velvety_skin_shading_within_defined_shadow_shapes",
+      "selective_dimensional_modeling",
+      "saturated_local_colors",
+      "precise_variable_weight_lineart",
+      "subtle_skin_gradients",
+      "crisp_metallic_details"
+    ],
+    "negative": [
+      "uniformly_flat_skin_shading",
+      "plastic_skin",
+      "photorealistic_rendering",
+      "diffuse_painterly_blending",
+      "weak_cel_boundaries",
+      "excessive_airbrushing",
+      "muddy_lineart",
+      "chibi_proportions",
+      "washed_out_colors"
+    ],
+    "preview": "assets/style-previews/velvet_cel_2_5.webp"
+  },
+  {
+    "id": "arcane_jewel_2_5",
+    "legacyId": "arcane-jewel-2-5",
+    "name": "Arcane Jewel 2.5",
+    "revision": 1,
+    "familyIds": [
+      "anime_cel_hybrid_rendering",
+      "cel_shading",
+      "hybrid_rendering"
+    ],
+    "category": "Anime · Cel & Hybrid Rendering",
+    "labels": [
+      "Cel shading",
+      "Hybrid rendering"
+    ],
+    "positive": [
+      "polished_fantasy_anime_illustration",
+      "refined_semi_realistic_modeling",
+      "rich_gemstone_palette",
+      "luminous_translucent_accents",
+      "selective_glossy_highlights",
+      "iridescent_details",
+      "intricate_metallic_surfaces",
+      "soft_volumetric_lighting"
+    ],
+    "negative": [
+      "dull_uniform_colors",
+      "uniformly_matte_materials",
+      "photorealistic_rendering",
+      "crude_lineart",
+      "muddy_shading",
+      "plastic_looking_materials",
+      "uniformly_flat_cel_shading",
+      "washed_out_lighting"
+    ],
+    "preview": "assets/style-previews/arcane_jewel_2_5.webp"
+  },
+  {
+    "id": "ilyku_hybrid_realism_crisp",
+    "legacyId": "ilyku-hybrid-realism-crisp",
+    "name": "Ilyku Hybrid Realism — Crisp",
+    "revision": 1,
+    "familyIds": [
+      "anime_cel_hybrid_rendering",
+      "cel_shading",
+      "hybrid_rendering"
+    ],
+    "category": "Anime · Cel & Hybrid Rendering",
+    "labels": [
+      "Cel shading",
+      "Hybrid rendering"
+    ],
+    "positive": [
+      "crisp_semi_realistic_anime_illustration",
+      "refined_adult_anime_features",
+      "clean_facial_planes",
+      "controlled_linework",
+      "sharp_shape_definition",
+      "selective_soft_shading",
+      "realistic_anatomy",
+      "sculpted_hair_locks",
+      "clear_silhouette",
+      "subtle_skin_modeling",
+      "cinematic_lighting",
+      "controlled_tonal_transitions"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "exaggerated_anime_facial_proportions",
+      "chibi_proportions",
+      "uniform_airbrush_shading",
+      "excessive_painterly_blending",
+      "muddy_facial_planes",
+      "plastic_skin",
+      "blurry_contours",
+      "uniformly_flat_cel_shading",
+      "heavy_black_outlines",
+      "over_smoothed_hair",
+      "distorted_anatomy"
+    ],
+    "preview": "assets/style-previews/ilyku_hybrid_realism_crisp.webp"
+  },
+  {
+    "id": "vintage_halftone_anime_25_rich",
+    "legacyId": "vintage-halftone-anime-25-rich",
+    "name": "Vintage Halftone Anime 2.5 — Rich",
+    "revision": 1,
+    "familyIds": [
+      "anime_cel_hybrid_rendering",
+      "cel_shading",
+      "halftone"
+    ],
+    "category": "Anime · Cel & Hybrid Rendering",
+    "labels": [
+      "Cel shading",
+      "Halftone"
+    ],
+    "positive": [
+      "vintage_halftone_anime_2_5_rich",
+      "rich_graphic_anime_illustration",
+      "dense_selective_halftone",
+      "developed_print_textures",
+      "layered_graphic_shadows",
+      "controlled_linework",
+      "rich_readable_color_masses",
+      "increased_environmental_detail",
+      "greater_atmospheric_depth",
+      "vintage_print_character",
+      "polished_anime_comic_finish"
+    ],
+    "negative": [
+      "photorealism",
+      "semi_realistic_drift",
+      "excessive_realistic_modeling",
+      "soft_airbrushed_shading",
+      "painterly_blending",
+      "glossy_cgi",
+      "muddy_details",
+      "illegible_halftone",
+      "excessive_gradients",
+      "weak_linework"
+    ],
+    "preview": "assets/style-previews/vintage_halftone_anime_25_rich.webp",
+    "formulaStatus": "negative-operational"
+  },
+  {
+    "id": "ink_noir_anime",
+    "legacyId": "ink-noir-anime",
+    "name": "Ink Noir Anime",
+    "revision": 1,
+    "familyIds": [
+      "ink_noir_sketch",
+      "ink",
+      "linework"
+    ],
+    "category": "Ink · Noir & Sketch",
+    "labels": [
+      "Ink",
+      "Linework"
+    ],
+    "positive": [
+      "monochrome_noir_anime_illustration",
+      "high_contrast_black_ink_masses",
+      "white_negative_space",
+      "semi_realistic_anime_linework",
+      "selective_grey_modeling",
+      "dry_brush_texture",
+      "ink_splashes"
+    ],
+    "negative": [
+      "colored_pigments",
+      "pastel_colors",
+      "soft_painterly_shading",
+      "photorealistic_rendering",
+      "gradient_dominated_shading",
+      "low_contrast"
+    ],
+    "preview": "assets/style-previews/ink_noir_anime.webp"
+  },
+  {
+    "id": "ink_noir_anime_chroma_accent",
+    "legacyId": "ink-noir-anime-chroma-accent",
+    "name": "Ink Noir Anime + Chroma Accent",
+    "revision": 1,
+    "familyIds": [
+      "ink_noir_sketch",
+      "ink",
+      "linework"
+    ],
+    "category": "Ink · Noir & Sketch",
+    "labels": [
+      "Ink",
+      "Linework"
+    ],
+    "positive": [
+      "noir_anime_ink_illustration",
+      "predominantly_black_and_white",
+      "one_restrained_accent_color_in_selected_areas",
+      "high_contrast_inkwork",
+      "solid_black_masses",
+      "white_negative_space",
+      "semi_realistic_anime_linework"
+    ],
+    "negative": [
+      "broad_full_color_fills",
+      "multicolor_palette",
+      "rainbow_colors",
+      "soft_painterly_shading",
+      "photorealistic_rendering",
+      "gradient_dominated_shading",
+      "low_contrast"
+    ],
+    "preview": "assets/style-previews/ink_noir_anime_chroma_accent.webp"
+  },
+  {
+    "id": "ink_noir_anime_chroma_accent_motion_trails",
+    "legacyId": "ink-noir-anime-chroma-accent-motion-trails",
+    "name": "Ink Noir Anime + Chroma Accent + Motion Trails",
+    "revision": 1,
+    "familyIds": [
+      "ink_noir_sketch",
+      "ink",
+      "linework"
+    ],
+    "category": "Ink · Noir & Sketch",
+    "labels": [
+      "Ink",
+      "Linework"
+    ],
+    "positive": [
+      "noir_anime_ink_illustration",
+      "predominantly_black_and_white",
+      "one_selective_accent_color",
+      "directional_colored_trails_following_the_subject_s_movement",
+      "localized_motion_blur_in_the_trails",
+      "crisp_main_subject",
+      "high_contrast_ink_masses",
+      "white_negative_space"
+    ],
+    "negative": [
+      "broad_full_color_fills",
+      "multicolor_palette",
+      "unrelated_decorative_trails",
+      "motion_blur_across_the_face",
+      "photorealistic_rendering",
+      "soft_painterly_shading",
+      "low_contrast"
+    ],
+    "preview": "assets/style-previews/ink_noir_anime_chroma_accent_motion_trails.webp"
+  },
+  {
+    "id": "ink_wash_cinematic",
+    "legacyId": "ink-wash-cinematic",
+    "name": "Ink & Wash Cinematic",
+    "revision": 1,
+    "familyIds": [
+      "ink_noir_sketch",
+      "ink",
+      "linework"
+    ],
+    "category": "Ink · Noir & Sketch",
+    "labels": [
+      "Ink",
+      "Linework"
+    ],
+    "positive": [
+      "cinematic_ink_and_wash_illustration",
+      "expressive_brushwork",
+      "translucent_ink_washes",
+      "atmospheric_depth",
+      "sparse_selective_detail",
+      "generous_negative_space",
+      "cinematic_composition",
+      "visible_paper_texture"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "glossy_digital_surfaces",
+      "uniform_hard_comic_outlines",
+      "saturated_pop_colors",
+      "hard_cel_shading",
+      "uniformly_dense_detail",
+      "textureless_airbrush_gradients"
+    ],
+    "preview": "assets/style-previews/ink_wash_cinematic.webp"
+  },
+  {
+    "id": "clean_line_pencil_sketch",
+    "legacyId": "clean-line-pencil-sketch",
+    "name": "Clean Line + Pencil Sketch",
+    "revision": 1,
+    "familyIds": [
+      "ink_noir_sketch",
+      "ink",
+      "linework"
+    ],
+    "category": "Ink · Noir & Sketch",
+    "labels": [
+      "Ink",
+      "Linework"
+    ],
+    "positive": [
+      "anime_comic_line_illustration",
+      "precise_clean_contours",
+      "refined_facial_linework",
+      "selective_pencil_accents",
+      "visible_underdrawing_in_selected_areas",
+      "expressive_construction_strokes",
+      "dynamic_motion_lines",
+      "occasional_rough_edges",
+      "polished_sketch_hybrid"
+    ],
+    "negative": [
+      "fully_painted_surfaces",
+      "dominant_solid_ink_masses",
+      "photorealistic_rendering",
+      "uniformly_rough_linework",
+      "diffuse_airbrushing",
+      "heavy_cel_shading",
+      "muddy_contours",
+      "uniform_pencil_texture",
+      "invisible_lineart",
+      "glossy_cgi"
+    ],
+    "preview": "assets/style-previews/clean_line_pencil_sketch.webp"
+  },
+  {
+    "id": "crooked_gothic_cartoon_ink_shadow",
+    "legacyId": "crooked-gothic-cartoon-ink-shadow",
+    "name": "Crooked Gothic Cartoon — Ink & Shadow",
+    "revision": 1,
+    "familyIds": [
+      "ink_noir_sketch",
+      "ink",
+      "linework",
+      "gothic"
+    ],
+    "category": "Ink · Noir & Sketch",
+    "labels": [
+      "Ink",
+      "Linework",
+      "Gothic"
+    ],
+    "positive": [
+      "crooked_gothic_cartoon",
+      "ink_and_shadow",
+      "stylized_gothic_cartoon_illustration",
+      "deliberately_crooked_architecture",
+      "warped_perspective",
+      "elongated_theatrical_silhouettes",
+      "expressive_black_ink_linework",
+      "irregular_contour_weight",
+      "deep_solid_black_shadows",
+      "exaggerated_angular_shapes",
+      "eerie_storybook_atmosphere",
+      "macabre_visual_storytelling",
+      "twisted_trees",
+      "distorted_gothic_interiors",
+      "dramatic_chiaroscuro",
+      "selective_muted_colors",
+      "strong_negative_space",
+      "handmade_ink_texture",
+      "expressive_character_gestures",
+      "controlled_cartoon_deformation",
+      "cinematic_gothic_composition"
+    ],
+    "negative": [
+      "photorealism",
+      "glossy_3d_animation",
+      "generic_cute_cartoon",
+      "polished_disney_style_rendering",
+      "realistic_architectural_geometry",
+      "perfectly_straight_perspective",
+      "soft_airbrushed_shading",
+      "bright_cheerful_palette",
+      "excessive_gradients",
+      "weak_shadows",
+      "uniform_vector_outlines",
+      "random_anatomical_mistakes",
+      "muddy_inkwork",
+      "cluttered_composition",
+      "excessive_surface_detail"
+    ],
+    "preview": "assets/style-previews/crooked_gothic_cartoon_ink_shadow.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "cinematic_painterly_graphic_novel",
+    "legacyId": "cinematic-painterly-graphic-novel",
+    "name": "Cinematic Painterly Graphic Novel",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "narrative",
+      "concept_art"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Narrative",
+      "Concept art"
+    ],
+    "positive": [
+      "cinematic_graphic_novel_illustration",
+      "expressive_painterly_brushwork",
+      "watercolor_like_textures",
+      "dramatic_lighting",
+      "narrative_composition",
+      "atmospheric_depth"
+    ],
+    "negative": [
+      "flat_vector_rendering",
+      "photorealistic_rendering",
+      "uniformly_hard_anime_cel_shading",
+      "sterile_digital_surfaces",
+      "chibi_proportions",
+      "flat_atmosphere",
+      "plastic_materials"
+    ],
+    "preview": "assets/style-previews/cinematic_painterly_graphic_novel.webp"
+  },
+  {
+    "id": "poetic_strip_style",
+    "legacyId": "poetic-strip-style",
+    "name": "Poetic Strip Style",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "narrative",
+      "concept_art"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Narrative",
+      "Concept art"
+    ],
+    "positive": [
+      "poetic_narrative_comic_illustration",
+      "refined_adult_anime_comic_characters",
+      "delicate_organic_linework",
+      "elegantly_simplified_anatomy",
+      "subtle_expressions",
+      "natural_gestures",
+      "restrained_cel_shading",
+      "selective_soft_tonal_transitions",
+      "harmonious_palette",
+      "simple_atmospheric_backgrounds",
+      "generous_negative_space",
+      "quiet_cinematic_composition"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "uniformly_dense_detail",
+      "heavy_black_outlines",
+      "explosive_pop_comic_staging",
+      "uniformly_hard_cel_shading",
+      "glossy_cgi",
+      "excessive_painterly_blending",
+      "neon_saturation",
+      "chibi_proportions",
+      "melodramatic_expressions",
+      "cluttered_backgrounds",
+      "excessive_visual_effects"
+    ],
+    "preview": "assets/style-previews/poetic_strip_style.webp"
+  },
+  {
+    "id": "franco_belgian_bd_2_5_rich",
+    "legacyId": "franco-belgian-bd-2-5-rich",
+    "name": "Franco-Belgian BD 2.5 — Rich",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "clear_line",
+      "rich_shading"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Clear line",
+      "Rich shading"
+    ],
+    "positive": [
+      "clean_european_comic_illustration",
+      "ligne_claire_influence",
+      "crisp_black_lineart_with_controlled_varied_line_weight",
+      "clean_local_colors",
+      "rich_tonal_shading",
+      "restrained_graphic_shadows",
+      "selective_soft_modeling",
+      "realistic_illustrated_materials",
+      "natural_anatomy",
+      "refined_facial_planes",
+      "softly_modeled_skin",
+      "sculpted_hair_masses",
+      "atmospheric_perspective",
+      "controlled_cinematic_lighting",
+      "precise_environmental_drawing",
+      "subtle_paper_texture",
+      "polished_european_album_finish"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "painterly_brushwork",
+      "diffuse_anime_airbrushing",
+      "heavy_halftone",
+      "visible_dithering",
+      "american_pop_comic_rendering",
+      "distressed_newspaper_printing",
+      "muddy_colors",
+      "excessive_gradients",
+      "glossy_cgi",
+      "heavy_bloom",
+      "rough_sketch_lines",
+      "exaggerated_manga_effects",
+      "weak_lineart",
+      "over_rendered_surfaces"
+    ],
+    "preview": "assets/style-previews/franco_belgian_bd_2_5_rich.webp"
+  },
+  {
+    "id": "franco_belgian_bd_2_5_color_album",
+    "legacyId": "franco-belgian-bd-2-5-color-album",
+    "name": "Franco-Belgian BD 2.5 — Color Album",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "clear_line",
+      "color_album",
+      "experimental"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Clear line",
+      "Color album",
+      "Experimental"
+    ],
+    "positive": [
+      "franco_belgian_color_comic_illustration",
+      "bande_dessinee",
+      "single_comic_panel",
+      "ligne_claire_influence",
+      "crisp_black_lineart",
+      "controlled_varied_line_weight",
+      "clean_local_colors",
+      "rich_color_shading",
+      "restrained_graphic_shadows",
+      "selective_soft_tonal_modeling",
+      "natural_anatomy",
+      "refined_facial_modeling",
+      "sculpted_hair_masses",
+      "realistic_illustrated_materials",
+      "atmospheric_perspective",
+      "controlled_cinematic_lighting",
+      "clean_detailed_environments",
+      "precise_object_definition",
+      "balanced_narrative_composition",
+      "subtle_paper_texture",
+      "polished_european_comic_album_finish"
+    ],
+    "negative": [
+      "photorealism",
+      "painterly_brushwork",
+      "soft_airbrushed_anime_rendering",
+      "weak_or_blurred_lineart",
+      "muddy_colors",
+      "excessive_gradients",
+      "glossy_3d_cgi",
+      "heavy_bloom",
+      "rough_sketch_lines",
+      "heavy_halftone",
+      "visible_dithering",
+      "distressed_newspaper_print",
+      "exaggerated_manga_effects",
+      "over_rendered_surfaces",
+      "multi_panel_layout",
+      "speech_bubbles",
+      "text",
+      "watermark"
+    ],
+    "preview": "assets/style-previews/franco_belgian_bd_2_5_color_album.webp"
+  },
+  {
+    "id": "franco_belgian_bd_25_anime",
+    "legacyId": "franco-belgian-bd-25-anime",
+    "name": "Franco-Belgian BD 2.5 — Anime",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "clear_line",
+      "rich_shading",
+      "anime"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Clear line",
+      "Rich shading",
+      "Anime"
+    ],
+    "positive": [
+      "franco_belgian_bd_2_5_anime",
+      "refined_adult_anime_character_design",
+      "preserved_anime_facial_identity",
+      "expressive_large_anime_eyes",
+      "delicate_compact_nose",
+      "soft_facial_features",
+      "voluminous_structured_anime_hair",
+      "clean_european_bande_dessinee_linework",
+      "crisp_variable_weight_contours",
+      "refined_ligne_claire_influence",
+      "rich_dimensional_shading",
+      "selective_realism",
+      "subtle_integrated_halftone_texture",
+      "realistic_skin_and_fabric_materials",
+      "natural_adult_anatomy",
+      "cinematic_lighting",
+      "controlled_atmospheric_depth",
+      "polished_european_comic_illustration",
+      "elegant_color_separation",
+      "refined_graphic_readability"
+    ],
+    "negative": [
+      "westernized_facial_features",
+      "generic_european_comic_face",
+      "photorealism",
+      "american_superhero_comic_style",
+      "heavy_muscular_comic_anatomy",
+      "flat_cel_only_shading",
+      "excessive_painterly_blending",
+      "glossy_cgi",
+      "plastic_skin",
+      "childish_proportions",
+      "chibi",
+      "distorted_anatomy",
+      "muddy_linework",
+      "excessive_halftone",
+      "exaggerated_manga_effects",
+      "weak_facial_identity",
+      "excessive_realistic_facial_reconstruction"
+    ],
+    "preview": "assets/style-previews/franco_belgian_bd_25_anime.webp",
+    "formulaStatus": "reconstructed-from-canonical-definition"
+  },
+  {
+    "id": "franco_belgian_coquette_halftone_25_rich",
+    "legacyId": "franco-belgian-coquette-halftone-25-rich",
+    "name": "Franco-Belgian Coquette Halftone 2.5 — Rich",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "clear_line",
+      "halftone",
+      "coquette"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Clear line",
+      "Halftone",
+      "Coquette"
+    ],
+    "positive": [
+      "franco_belgian_coquette_halftone_2_5_rich",
+      "elegant_european_bande_dessinee_illustration",
+      "refined_ligne_claire",
+      "crisp_variable_weight_lineart",
+      "adult_anime_comic_character_design",
+      "rich_dimensional_shading",
+      "selective_realism",
+      "integrated_halftone_textures",
+      "dense_selective_print_dots",
+      "layered_graphic_shadows",
+      "delicate_lace_patterns",
+      "decorative_ribbons",
+      "elegant_bows",
+      "refined_coquette_fashion",
+      "natural_adult_anatomy",
+      "polished_skin_modeling",
+      "rich_controlled_palette",
+      "subtle_vintage_print_character",
+      "cinematic_depth",
+      "readable_environmental_detail",
+      "sophisticated_european_comic_finish"
+    ],
+    "negative": [
+      "photorealism",
+      "generic_manga_rendering",
+      "american_superhero_comic_style",
+      "chaotic_halftone_overlay",
+      "random_print_dots",
+      "excessive_dithering",
+      "muddy_color_separation",
+      "weak_lineart",
+      "heavy_painterly_blending",
+      "glossy_cgi",
+      "plastic_skin",
+      "childish_proportions",
+      "exaggerated_anatomy",
+      "excessive_accessories",
+      "flat_cel_only_shading",
+      "illegible_details"
+    ],
+    "preview": "assets/style-previews/franco_belgian_coquette_halftone_25_rich.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "retro_sunday_comics_2_5_80s_pop_halftone",
+    "legacyId": "retro-sunday-comics-2-5-80s-pop-halftone",
+    "name": "Retro Sunday Comics 2.5 — 80s Pop Halftone",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "80s_pop",
+      "halftone"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "80s pop",
+      "Halftone"
+    ],
+    "positive": [
+      "single_full_frame_retro_american_newspaper_comic_illustration",
+      "one_continuous_scene",
+      "bold_black_outlines_with_varied_line_weight",
+      "hard_graphic_cel_shadows",
+      "vibrant_flat_color_masses",
+      "vivid_1980s_pop_palette",
+      "pronounced_halftone_dots",
+      "visible_dithering",
+      "vintage_print_texture",
+      "subtle_ink_registration_imperfections",
+      "expressive_comic_characters",
+      "clean_stylized_anatomy",
+      "strong_silhouettes",
+      "narrative_staging",
+      "selective_dimensional_modeling",
+      "cinematic_depth"
+    ],
+    "negative": [
+      "multi_panel_layout",
+      "panel_borders",
+      "speech_bubbles",
+      "excessive_text",
+      "photorealistic_rendering",
+      "painterly_brushwork",
+      "soft_anime_airbrushing",
+      "excessive_gradients",
+      "invisible_lineart",
+      "glossy_cgi",
+      "muddy_colors",
+      "low_contrast",
+      "sterile_vector_surfaces",
+      "hyper_detailed_photographic_textures"
+    ],
+    "preview": "assets/style-previews/retro_sunday_comics_2_5_80s_pop_halftone.webp"
+  },
+  {
+    "id": "painted_sketch_concept_art",
+    "legacyId": "painted-sketch-concept-art",
+    "name": "Painted Sketch / Concept Art",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "narrative",
+      "concept_art"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Narrative",
+      "Concept art"
+    ],
+    "positive": [
+      "anime_comic_concept_painting",
+      "matte_digital_gouache_texture",
+      "dry_brush_marks",
+      "broad_painted_color_masses",
+      "irregular_softened_edges",
+      "selective_sketch_lines_and_underdrawing",
+      "expressive_contour_fragments",
+      "atmospheric_brushwork",
+      "softly_painted_facial_forms",
+      "dynamic_hair_strokes",
+      "textured_background",
+      "warm_cinematic_color_interaction",
+      "deliberately_unfinished_passages"
+    ],
+    "negative": [
+      "uniform_hard_ink_contours",
+      "perfectly_clean_vector_lineart",
+      "cel_only_shading",
+      "glossy_polished_anime_surfaces",
+      "photorealistic_rendering",
+      "plastic_skin",
+      "textureless_airbrushing",
+      "sterile_digital_surfaces",
+      "uniformly_sharp_edges",
+      "rigid_contour_separation"
+    ],
+    "preview": "assets/style-previews/painted_sketch_concept_art.webp"
+  },
+  {
+    "id": "technical_ligne_claire_25",
+    "legacyId": "technical-ligne-claire-25",
+    "name": "Technical Ligne Claire 2.5",
+    "revision": 1,
+    "familyIds": [
+      "illustration_narrative_concept",
+      "clear_line",
+      "technical_drawing"
+    ],
+    "category": "Illustration · Narrative & Concept",
+    "labels": [
+      "Clear line",
+      "Technical drawing"
+    ],
+    "positive": [
+      "technical_ligne_claire_2_5",
+      "dense_coherent_linework",
+      "hierarchical_technical_detailing",
+      "precise_mechanical_construction",
+      "consistent_perspective",
+      "readable_micro_detail",
+      "controlled_contour_weight",
+      "clean_technical_drawing",
+      "european_comic_illustration",
+      "clear_structural_separation",
+      "believable_machinery",
+      "functional_object_design",
+      "layered_mechanical_components",
+      "precise_architectural_drawing",
+      "weathered_surfaces",
+      "realistic_material_wear",
+      "selective_realism",
+      "restrained_graphic_shading",
+      "high_visual_clarity",
+      "polished_bande_dessinee_finish"
+    ],
+    "negative": [
+      "photorealism",
+      "painterly_rendering",
+      "loose_sketch_construction",
+      "chaotic_line_density",
+      "inconsistent_perspective",
+      "decorative_fake_detail",
+      "random_greebling",
+      "unreadable_micro_detail",
+      "excessive_contour_weight",
+      "soft_airbrushed_rendering",
+      "glossy_cgi_2",
+      "plastic_materials",
+      "muddy_surfaces",
+      "exaggerated_manga_effects",
+      "flat_generic_machinery",
+      "impossible_mechanical_construction"
+    ],
+    "preview": "assets/style-previews/technical_ligne_claire_25.webp",
+    "formulaStatus": "provided"
+  },
+  {
+    "id": "poetic_contemporary_art_nouveau",
+    "legacyId": "poetic-contemporary-art-nouveau",
+    "name": "Poetic Contemporary Art Nouveau",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative"
+    ],
+    "positive": [
+      "contemporary_art_nouveau_illustration",
+      "flowing_organic_ornament",
+      "integrated_botanical_motifs",
+      "watercolor_and_gouache_textures",
+      "delicate_brushwork",
+      "muted_pastel_palette",
+      "luminous_skin_shading",
+      "dreamlike_atmosphere"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "hard_cel_shading",
+      "heavy_comic_outlines",
+      "cyberpunk_neon_colors",
+      "industrial_geometry",
+      "harsh_contrast",
+      "plastic_cgi",
+      "gritty_textures"
+    ],
+    "preview": "assets/style-previews/poetic_contemporary_art_nouveau.webp"
+  },
+  {
+    "id": "ornamental_flat_anime",
+    "legacyId": "ornamental-flat-anime",
+    "name": "Ornamental Flat Anime",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative"
+    ],
+    "positive": [
+      "decorative_flat_color_anime_illustration",
+      "strong_silhouettes",
+      "limited_curated_palette",
+      "dense_organized_ornament",
+      "selective_dark_linework",
+      "minimal_cel_shading",
+      "decorative_negative_space",
+      "poster_like_composition",
+      "stylized_textile_and_jewelry_motifs",
+      "elegantly_simplified_anatomy"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "soft_volumetric_shading",
+      "painterly_blending",
+      "photographic_skin_texture",
+      "excessive_gradients",
+      "weak_silhouettes",
+      "plain_undecorated_backgrounds",
+      "disorganized_patterns"
+    ],
+    "preview": "assets/style-previews/ornamental_flat_anime.webp"
+  },
+  {
+    "id": "ornamental_flat_anime_baroque_elaborate",
+    "legacyId": "ornamental-flat-anime-baroque-elaborate",
+    "name": "Ornamental Flat Anime — Baroque / Elaborate",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative"
+    ],
+    "positive": [
+      "decorative_flat_color_anime_illustration",
+      "strong_silhouettes",
+      "limited_curated_palette",
+      "minimal_cel_shading",
+      "selective_dark_linework",
+      "oversized_costume_shapes",
+      "dense_baroque_ornament_integrated_into_clothing",
+      "japanese_textile_motifs",
+      "gothic_fairytale_atmosphere",
+      "patterned_negative_space"
+    ],
+    "negative": [
+      "sparse_decoration",
+      "minimalist_costumes",
+      "photorealistic_rendering",
+      "soft_painterly_modeling",
+      "plain_generic_outfits",
+      "weak_silhouettes",
+      "modern_casual_clothing",
+      "disorganized_ornament",
+      "excessive_gradients"
+    ],
+    "preview": "assets/style-previews/ornamental_flat_anime_baroque_elaborate.webp"
+  },
+  {
+    "id": "ornamental_nouveau_anime",
+    "legacyId": "ornamental-nouveau-anime",
+    "name": "Ornamental Nouveau Anime",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative"
+    ],
+    "positive": [
+      "refined_decorative_anime_illustration",
+      "art_nouveau_floral_arabesques",
+      "elegant_thin_lineart",
+      "restrained_vintage_palette",
+      "aged_paper_texture",
+      "ornamental_halos",
+      "filigree",
+      "decorative_framing",
+      "symmetrical_patterns"
+    ],
+    "negative": [
+      "photorealistic_rendering",
+      "thick_comic_outlines",
+      "neon_pop_colors",
+      "bare_minimalist_framing",
+      "hard_industrial_geometry",
+      "painterly_blur",
+      "plain_undecorated_backgrounds",
+      "random_asymmetrical_clutter"
+    ],
+    "preview": "assets/style-previews/ornamental_nouveau_anime.webp"
+  },
+  {
+    "id": "ornamental_kawaii_glam",
+    "legacyId": "ornamental-kawaii-glam",
+    "name": "Ornamental Kawaii Glam",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative"
+    ],
+    "positive": [
+      "decorative_kawaii_illustration_of_clearly_adult_characters",
+      "stylized_compact_proportions",
+      "rounded_expressive_faces",
+      "flat_cel_shading",
+      "playful_cheerful_gestures",
+      "elaborate_decorative_fashion",
+      "elegant_accessories",
+      "glamorous_graphic_finish"
+    ],
+    "negative": [
+      "child_characters",
+      "photorealistic_rendering",
+      "gritty_textures",
+      "severe_dramatic_mood",
+      "plain_clothing",
+      "heavily_muscular_anatomy",
+      "horror_imagery",
+      "sterile_minimalism"
+    ],
+    "preview": "assets/style-previews/ornamental_kawaii_glam.webp"
+  },
+  {
+    "id": "ornamental_kawaii_flat_eccentric",
+    "legacyId": "ornamental-kawaii-flat-eccentric",
+    "name": "Ornamental Kawaii Flat — Eccentric",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative"
+    ],
+    "positive": [
+      "eccentric_decorative_flat_color_illustration_of_clearly_adult_characters",
+      "super_deformed_stylized_proportions",
+      "oversized_heads",
+      "minimal_shading",
+      "bold_dark_silhouette_masses",
+      "exaggerated_ornamental_costumes",
+      "playful_expressions",
+      "exuberant_graphic_ornament"
+    ],
+    "negative": [
+      "child_characters",
+      "photorealistic_rendering",
+      "naturalistic_body_proportions",
+      "soft_volumetric_shading",
+      "painterly_blending",
+      "plain_costumes",
+      "weak_silhouettes",
+      "sparse_decoration"
+    ],
+    "preview": "assets/style-previews/ornamental_kawaii_flat_eccentric.webp"
+  },
+  {
+    "id": "neo_japonisme_ornamental_25",
+    "legacyId": "neo-japonisme-ornamental-25",
+    "name": "Neo-Japonisme Ornamental 2.5",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative",
+      "japonisme"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative",
+      "Japonisme"
+    ],
+    "positive": [
+      "neo_japonisme_ornamental_2_5",
+      "contemporary_japanese_decorative_illustration",
+      "refined_anime_character_design",
+      "asymmetrical_ornamental_composition",
+      "japanese_woodblock_print_influence",
+      "traditional_textile_patterns",
+      "flowing_wave_motifs",
+      "stylized_botanical_ornaments",
+      "elegant_fan_shapes",
+      "controlled_negative_space",
+      "harmonious_decorative_rhythm",
+      "refined_variable_weight_linework",
+      "clean_readable_silhouettes",
+      "selective_2_5d_shading",
+      "sophisticated_limited_palette",
+      "flat_graphic_color_masses",
+      "selective_dimensional_modeling",
+      "elegant_pattern_integration",
+      "decorative_environmental_storytelling",
+      "polished_contemporary_japonisme"
+    ],
+    "negative": [
+      "photorealism",
+      "generic_anime_background",
+      "european_art_nouveau_ornamentation",
+      "baroque_overload",
+      "excessive_floral_clutter",
+      "random_japanese_symbols",
+      "chaotic_pattern_placement",
+      "symmetrical_wallpaper_composition",
+      "muddy_colors",
+      "excessive_gradients",
+      "glossy_cgi",
+      "heavy_comic_outlines",
+      "weak_silhouettes",
+      "distorted_anatomy",
+      "excessive_realistic_textures",
+      "illegible_facial_features"
+    ],
+    "preview": "assets/style-previews/neo_japonisme_ornamental_25.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "ornamental_chromatic_anime_yurari_banri",
+    "legacyId": "ornamental-chromatic-anime-yurari-banri",
+    "name": "Ornamental Chromatic Anime — Yurari Banri",
+    "revision": 1,
+    "familyIds": [
+      "decorative_nouveau_kawaii",
+      "ornamental",
+      "decorative",
+      "chromatic"
+    ],
+    "category": "Decorative · Nouveau & Kawaii",
+    "labels": [
+      "Ornamental",
+      "Decorative",
+      "Chromatic"
+    ],
+    "positive": [
+      "ornamental_chromatic_anime",
+      "yurari_banri_aesthetic_influence",
+      "refined_anime_character_design",
+      "expressive_anime_eyes",
+      "elegant_facial_features",
+      "intricate_ornamental_details",
+      "rich_chromatic_contrasts",
+      "sophisticated_saturated_palette",
+      "decorative_graphic_patterns",
+      "flowing_hair_masses",
+      "delicate_variable_weight_linework",
+      "selective_dimensional_shading",
+      "luminous_color_accents",
+      "harmonious_color_separation",
+      "intricate_costume_detailing",
+      "layered_decorative_composition"
+    ],
+    "negative": [
+      "photorealism",
+      "generic_anime_rendering",
+      "dull_colors",
+      "muddy_palette",
+      "excessive_airbrushing",
+      "heavy_western_comic_outlines",
+      "flat_lifeless_shading",
+      "chaotic_ornamentation",
+      "poor_silhouette_readability",
+      "distorted_anatomy",
+      "oversaturated_skin",
+      "plastic_textures",
+      "cluttered_facial_details"
+    ],
+    "preview": "assets/style-previews/ornamental_chromatic_anime_yurari_banri.webp",
+    "formulaStatus": "provided"
+  },
+  {
+    "id": "graffiti_glam_anime_harajuku_pop_anime",
+    "legacyId": "graffiti-glam-anime-harajuku-pop-anime",
+    "name": "Graffiti Glam Anime / Harajuku Pop Anime",
+    "revision": 1,
+    "familyIds": [
+      "pop_street_graffiti",
+      "pop",
+      "street_fashion"
+    ],
+    "category": "Pop · Street & Graffiti",
+    "labels": [
+      "Pop",
+      "Street fashion"
+    ],
+    "positive": [
+      "glamorous_harajuku_street_fashion_anime_illustration",
+      "vibrant_graffiti_splashes",
+      "neon_palette",
+      "selective_glossy_highlights",
+      "detailed_fashion_accessories",
+      "dynamic_graphic_composition"
+    ],
+    "negative": [
+      "muted_conservative_colors",
+      "photorealistic_rendering",
+      "vintage_sepia_treatment",
+      "static_flat_composition",
+      "painterly_realism",
+      "gothic_monochrome",
+      "sterile_studio_backgrounds",
+      "low_saturation"
+    ],
+    "preview": "assets/style-previews/graffiti_glam_anime_harajuku_pop_anime.webp"
+  },
+  {
+    "id": "cinematic_selective_realism",
+    "legacyId": "cinematic-selective-realism",
+    "name": "Cinematic Selective Realism",
+    "revision": 1,
+    "familyIds": [
+      "realism_cinematic_candid",
+      "realism",
+      "natural_framing"
+    ],
+    "category": "Realism · Cinematic & Candid",
+    "labels": [
+      "Realism",
+      "Natural framing"
+    ],
+    "positive": [
+      "cinematic_semi_realistic_illustration",
+      "realistic_materials",
+      "natural_perspective_and_anatomy",
+      "believable_environmental_lighting",
+      "photographic_depth",
+      "selectively_simplified_illustrative_detail"
+    ],
+    "negative": [
+      "exaggerated_cartoon_anatomy",
+      "exaggerated_anime_proportions",
+      "hard_cel_shading",
+      "heavy_comic_outlines",
+      "plastic_materials",
+      "flat_lighting",
+      "overprocessed_hdr",
+      "artificial_studio_lighting",
+      "oversaturated_colors"
+    ],
+    "preview": "assets/style-previews/cinematic_selective_realism.webp"
+  },
+  {
+    "id": "candid_unposed_photography",
+    "legacyId": "candid-unposed-photography",
+    "name": "Candid / Unposed Photography",
+    "revision": 1,
+    "familyIds": [
+      "realism_cinematic_candid",
+      "realism",
+      "natural_framing"
+    ],
+    "category": "Realism · Cinematic & Candid",
+    "labels": [
+      "Realism",
+      "Natural framing"
+    ],
+    "positive": [
+      "candid_environmental_portrait_photography",
+      "unposed_moment",
+      "spontaneous_body_language",
+      "natural_gestures",
+      "slightly_imperfect_framing",
+      "ambient_available_light"
+    ],
+    "negative": [
+      "stiff_studio_posing",
+      "fashion_catalogue_staging",
+      "rigid_symmetrical_composition",
+      "mannequin_posture",
+      "deliberately_posed_camera_gaze",
+      "artificial_studio_lighting",
+      "overpolished_composition"
+    ],
+    "preview": "assets/style-previews/candid_unposed_photography.webp"
+  },
+  {
+    "id": "neo_vintage_glamour_cinematic",
+    "legacyId": "neo-vintage-glamour-cinematic",
+    "name": "Neo-Vintage Glamour Cinematic",
+    "revision": 1,
+    "familyIds": [
+      "realism_cinematic_candid",
+      "realism",
+      "cinematic",
+      "neo_vintage_glamour"
+    ],
+    "category": "Realism · Cinematic & Candid",
+    "labels": [
+      "Realism",
+      "Cinematic",
+      "Neo-vintage glamour"
+    ],
+    "positive": [
+      "neo_vintage_glamour_cinematic",
+      "contemporary_cinematic_glamour",
+      "neo_vintage_color_grading",
+      "selective_realism",
+      "refined_chiaroscuro",
+      "soft_directional_cinematic_lighting",
+      "elegant_editorial_composition",
+      "sophisticated_character_presence",
+      "natural_anatomy",
+      "refined_facial_modeling",
+      "believable_skin_and_materials",
+      "warm_muted_highlights",
+      "deep_chromatic_shadows",
+      "selective_color_accents",
+      "subtle_analog_film_grain",
+      "atmospheric_depth",
+      "layered_composition",
+      "controlled_bloom",
+      "polished_cinematic_finish",
+      "modern_glamour_with_vintage_sensibility"
+    ],
+    "negative": [
+      "pure_photorealism",
+      "generic_retro_filter",
+      "heavy_sepia",
+      "washed_out_vintage_look",
+      "excessive_film_damage",
+      "strong_scratches",
+      "kitsch_pin_up_aesthetic",
+      "flat_studio_lighting",
+      "glossy_modern_commercial_look",
+      "neon_cyberpunk_palette",
+      "hard_cel_shading",
+      "heavy_comic_outlines",
+      "painterly_rendering",
+      "plastic_skin",
+      "excessive_bloom",
+      "oversaturated_colors",
+      "sterile_digital_finish"
+    ],
+    "preview": "assets/style-previews/neo_vintage_glamour_cinematic.webp",
+    "formulaStatus": "provided"
+  },
+  {
+    "id": "poetic_atmospheric_glamour_albi_bevacqua",
+    "legacyId": "poetic-atmospheric-glamour-albi-bevacqua",
+    "name": "Poetic Atmospheric Glamour — Albi × Bevacqua",
+    "revision": 1,
+    "familyIds": [
+      "realism_cinematic_candid",
+      "realism",
+      "natural_framing",
+      "soft_atmosphere"
+    ],
+    "category": "Realism · Cinematic & Candid",
+    "labels": [
+      "Realism",
+      "Natural framing",
+      "Soft atmosphere"
+    ],
+    "positive": [
+      "poetic_atmospheric_glamour",
+      "cinematic_fine_art_portrait",
+      "poetic_photographic_atmosphere",
+      "refined_illustrative_glamour",
+      "natural_adult_anatomy",
+      "delicate_facial_modeling",
+      "expressive_intimate_gaze",
+      "soft_directional_natural_light",
+      "atmospheric_haze",
+      "delicate_backlighting",
+      "luminous_skin",
+      "subtle_analog_texture",
+      "refined_muted_color_palette",
+      "soft_environmental_depth",
+      "painterly_photographic_transitions",
+      "elegant_narrative_composition",
+      "quiet_emotional_storytelling",
+      "selective_realism",
+      "natural_spontaneous_gesture",
+      "sophisticated_editorial_finish"
+    ],
+    "negative": [
+      "flat_studio_lighting",
+      "harsh_commercial_beauty_lighting",
+      "excessive_glamour_retouching",
+      "plastic_skin",
+      "glossy_cgi",
+      "heavy_comic_outlines",
+      "hard_cel_shading",
+      "oversaturated_colors",
+      "exaggerated_anatomy",
+      "theatrical_fashion_posing",
+      "excessive_bloom",
+      "artificial_fog",
+      "muddy_facial_features",
+      "sterile_background",
+      "generic_stock_photography",
+      "cluttered_composition"
+    ],
+    "preview": "assets/style-previews/poetic_atmospheric_glamour_albi_bevacqua.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "alessio_albi_atmospheric_natural_portrait",
+    "legacyId": "alessio-albi-atmospheric-natural-portrait",
+    "name": "Alessio Albi — Atmospheric Natural Portrait",
+    "revision": 1,
+    "familyIds": [
+      "realism_cinematic_candid",
+      "realism",
+      "natural_framing",
+      "portrait"
+    ],
+    "category": "Realism · Cinematic & Candid",
+    "labels": [
+      "Realism",
+      "Natural framing",
+      "Portrait"
+    ],
+    "positive": [
+      "atmospheric_natural_portrait_photography",
+      "poetic_environmental_portrait",
+      "authentic_adult_facial_features",
+      "natural_skin_texture",
+      "soft_available_light",
+      "subtle_directional_illumination",
+      "atmospheric_perspective",
+      "environmental_framing",
+      "organic_foreground_elements",
+      "delicate_natural_shadows",
+      "intimate_expression",
+      "unposed_body_language",
+      "shallow_depth_of_field",
+      "soft_background_separation",
+      "restrained_color_grading",
+      "natural_cinematic_composition",
+      "quiet_emotional_atmosphere",
+      "realistic_photographic_materials",
+      "subtle_film_grain",
+      "elegant_fine_art_portrait"
+    ],
+    "negative": [
+      "anime_illustration",
+      "comic_linework",
+      "cel_shading",
+      "glossy_cgi",
+      "plastic_skin",
+      "excessive_beauty_retouching",
+      "artificial_studio_lighting",
+      "hard_fashion_flash",
+      "extreme_saturation",
+      "heavy_hdr",
+      "exaggerated_facial_proportions",
+      "theatrical_posing",
+      "artificial_bokeh",
+      "excessive_bloom",
+      "oversharpening",
+      "sterile_commercial_portrait",
+      "cluttered_background",
+      "unnatural_skin_colors"
+    ],
+    "preview": "assets/style-previews/alessio_albi_atmospheric_natural_portrait.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "1990s_dark_fantasy_anime_gothic_western",
+    "legacyId": "1990s-dark-fantasy-anime-gothic-western",
+    "name": "1990s Dark Fantasy Anime / Gothic Western Anime",
+    "revision": 1,
+    "familyIds": [
+      "retro_fantasy_sci_fi",
+      "retro",
+      "fantasy_sci_fi"
+    ],
+    "category": "Retro · Fantasy & Sci-Fi",
+    "labels": [
+      "Retro",
+      "Fantasy / Sci-Fi"
+    ],
+    "positive": [
+      "1990s_dark_fantasy_anime_illustration",
+      "gothic_western_atmosphere",
+      "traditional_hand_drawn_cel_animation_aesthetic",
+      "visible_anime_linework",
+      "large_solid_black_shadow_masses",
+      "sparse_cel_shading",
+      "limited_palette",
+      "vintage_hand_painted_backgrounds"
+    ],
+    "negative": [
+      "glossy_contemporary_digital_anime",
+      "photorealistic_rendering",
+      "soft_airbrushed_characters",
+      "neon_pop_colors",
+      "smooth_cgi_shading",
+      "pastel_kawaii_treatment",
+      "sterile_vector_surfaces",
+      "excessive_bloom"
+    ],
+    "preview": "assets/style-previews/1990s_dark_fantasy_anime_gothic_western.webp"
+  },
+  {
+    "id": "vintage_painterly_retro_sci_fi_cover",
+    "legacyId": "vintage-painterly-retro-sci-fi-cover",
+    "name": "Vintage Painterly Retro Sci-Fi Cover",
+    "revision": 1,
+    "familyIds": [
+      "retro_fantasy_sci_fi",
+      "retro",
+      "fantasy_sci_fi"
+    ],
+    "category": "Retro · Fantasy & Sci-Fi",
+    "labels": [
+      "Retro",
+      "Fantasy / Sci-Fi"
+    ],
+    "positive": [
+      "1970s_1980s_science_fiction_cover_illustration",
+      "traditional_painted_textures",
+      "monumental_scale",
+      "atmospheric_perspective",
+      "analog_futurist_designs",
+      "dramatic_composition"
+    ],
+    "negative": [
+      "sleek_contemporary_sci_fi_design",
+      "glossy_cgi",
+      "cyberpunk_neon_colors",
+      "flat_anime_cel_shading",
+      "minimalist_design",
+      "photorealistic_rendering",
+      "sterile_3d_surfaces",
+      "contemporary_interface_graphics"
+    ],
+    "preview": "assets/style-previews/vintage_painterly_retro_sci_fi_cover.webp"
+  },
+  {
+    "id": "atomic_pulp_glamour_25",
+    "legacyId": "atomic-pulp-glamour-25",
+    "name": "Atomic Pulp Glamour 2.5",
+    "revision": 1,
+    "familyIds": [
+      "retro_fantasy_sci_fi",
+      "retro",
+      "fantasy_sci_fi",
+      "pulp"
+    ],
+    "category": "Retro · Fantasy & Sci-Fi",
+    "labels": [
+      "Retro",
+      "Fantasy / Sci-Fi",
+      "Pulp"
+    ],
+    "positive": [
+      "atomic_pulp_glamour_2_5",
+      "atomic_age_pulp_illustration",
+      "retro_futuristic_glamour",
+      "1950s_science_fiction_cover_art",
+      "refined_adult_character_design",
+      "dynamic_pulp_composition",
+      "bold_illustrative_contours",
+      "selective_2_5d_shading",
+      "rich_dimensional_graphic_shadows",
+      "saturated_vintage_color_palette",
+      "dramatic_cinematic_lighting",
+      "analog_science_fiction_machinery",
+      "chrome_details",
+      "retro_rockets",
+      "atomic_age_architecture",
+      "expressive_heroic_posing",
+      "polished_vintage_print_texture",
+      "strong_silhouette_readability",
+      "selective_realism",
+      "theatrical_visual_storytelling",
+      "glamorous_pulp_magazine_finish"
+    ],
+    "negative": [
+      "photorealism",
+      "glossy_modern_cgi",
+      "generic_cyberpunk",
+      "contemporary_futuristic_technology",
+      "sterile_science_fiction_design",
+      "excessive_neon",
+      "childish_cartoon_proportions",
+      "distorted_anatomy",
+      "random_mechanical_details",
+      "muddy_vintage_colors",
+      "chaotic_composition",
+      "excessive_visual_effects",
+      "heavy_painterly_abstraction",
+      "flat_lifeless_cel_shading",
+      "plastic_skin",
+      "illegible_silhouettes",
+      "kitsch_overload"
+    ],
+    "preview": "assets/style-previews/atomic_pulp_glamour_25.webp",
+    "formulaStatus": "reconstructed"
+  },
+  {
+    "id": "monumental_mythic_surrealism_dark_ritual",
+    "legacyId": "monumental-mythic-surrealism-dark-ritual",
+    "name": "Monumental Mythic Surrealism — Dark Ritual",
+    "revision": 1,
+    "familyIds": [
+      "surrealism_monumental_mythic",
+      "monumental",
+      "surreal"
+    ],
+    "category": "Surrealism · Monumental & Mythic",
+    "labels": [
+      "Monumental",
+      "Surreal"
+    ],
+    "positive": [
+      "monumental_mythic_surrealist_illustration",
+      "colossal_symbolic_architecture",
+      "sacred_geometry",
+      "occult_ceremonial_atmosphere",
+      "tiny_human_figures_for_scale",
+      "black_stone",
+      "drifting_smoke",
+      "firelight",
+      "dramatic_chiaroscuro"
+    ],
+    "negative": [
+      "cute_fantasy",
+      "cheerful_bright_colors",
+      "mundane_architecture",
+      "close_up_portrait_framing",
+      "small_scale_surroundings",
+      "casual_modern_settings",
+      "glossy_sci_fi_surfaces",
+      "whimsical_comedy"
+    ],
+    "preview": "assets/style-previews/monumental_mythic_surrealism_dark_ritual.webp"
+  },
+  {
+    "id": "monumental_mythic_surrealism_retro_sci_fi",
+    "legacyId": "monumental-mythic-surrealism-retro-sci-fi",
+    "name": "Monumental Mythic Surrealism — Retro Sci-Fi",
+    "revision": 1,
+    "familyIds": [
+      "surrealism_monumental_mythic",
+      "monumental",
+      "surreal"
+    ],
+    "category": "Surrealism · Monumental & Mythic",
+    "labels": [
+      "Monumental",
+      "Surreal"
+    ],
+    "positive": [
+      "monumental_surrealist_science_fiction_illustration",
+      "colossal_alien_structures",
+      "1970s_painted_cover_aesthetic",
+      "vast_barren_landscapes",
+      "impossible_machinery",
+      "tiny_human_silhouettes_for_scale",
+      "analog_futurism",
+      "cosmic_mystery"
+    ],
+    "negative": [
+      "sleek_contemporary_sci_fi_design",
+      "cyberpunk_cities",
+      "close_up_portrait_framing",
+      "cute_anime_treatment",
+      "small_scale_surroundings",
+      "corporate_futurism",
+      "glossy_cgi",
+      "mundane_technology"
+    ],
+    "preview": "assets/style-previews/monumental_mythic_surrealism_retro_sci_fi.webp"
+  },
+  {
+    "id": "monumental_mythic_surrealism_classical_metaphysical",
+    "legacyId": "monumental-mythic-surrealism-classical-metaphysical",
+    "name": "Monumental Mythic Surrealism — Classical Metaphysical",
+    "revision": 1,
+    "familyIds": [
+      "surrealism_monumental_mythic",
+      "monumental",
+      "surreal"
+    ],
+    "category": "Surrealism · Monumental & Mythic",
+    "labels": [
+      "Monumental",
+      "Surreal"
+    ],
+    "positive": [
+      "monumental_metaphysical_surrealist_illustration",
+      "colossal_classical_architecture",
+      "impossible_perspectives",
+      "vast_empty_plazas",
+      "enormous_statues",
+      "tiny_human_figures_for_scale",
+      "dreamlike_stillness"
+    ],
+    "negative": [
+      "busy_crowds",
+      "modern_cityscapes",
+      "cyberpunk_neon_colors",
+      "cozy_domestic_settings",
+      "close_up_portrait_framing",
+      "ordinary_architectural_scale",
+      "comic_action",
+      "cluttered_composition"
+    ],
+    "preview": "assets/style-previews/monumental_mythic_surrealism_classical_metaphysical.webp"
+  },
+  {
+    "id": "monumental_mythic_surrealism_dark_ritual_retro_sci_fi",
+    "legacyId": "monumental-mythic-surrealism-dark-ritual-retro-sci-fi",
+    "name": "Monumental Mythic Surrealism — Dark Ritual × Retro Sci-Fi",
+    "revision": 1,
+    "familyIds": [
+      "surrealism_monumental_mythic",
+      "monumental",
+      "surreal"
+    ],
+    "category": "Surrealism · Monumental & Mythic",
+    "labels": [
+      "Monumental",
+      "Surreal"
+    ],
+    "positive": [
+      "monumental_surrealist_retro_science_fiction_illustration",
+      "colossal_sacred_machinery",
+      "occult_technology",
+      "alien_ceremonial_architecture",
+      "tiny_human_figures_for_scale",
+      "dark_ritual_atmosphere",
+      "cosmic_dread",
+      "analog_futurist_design"
+    ],
+    "negative": [
+      "cute_fantasy",
+      "sleek_contemporary_sci_fi_design",
+      "mundane_machinery",
+      "close_up_portrait_framing",
+      "small_scale_surroundings",
+      "glossy_corporate_futurism",
+      "cheerful_colors",
+      "casual_everyday_settings"
+    ],
+    "preview": "assets/style-previews/monumental_mythic_surrealism_dark_ritual_retro_sci_fi.webp"
+  }
+]

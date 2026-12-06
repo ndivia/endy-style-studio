@@ -1,0 +1,62 @@
+{
+  "sourceRepository": "ndivia/endy-image-studio-data",
+  "sourceFile": "style-presets.js",
+  "sourceBlob": "152f839fc49bf94ff9b19e8322a34cf8809177f3",
+  "presets": 62,
+  "tags": 947,
+  "classification": "Provisional keyword classification of complete comma-delimited phrases; no synonym merging; historical categories and labels retained; original preview URLs are archival only.",
+  "categoryRules": [
+    [
+      "content",
+      "\\b(pose|posing|gestures?|body language|outfits?|clothing|costumes?|rockets?|architecture|machinery|human figures|human silhouettes|characters? for scale|trees|landscapes|fashion accessories|ribbons|bows|settings|interiors|cities)\\b"
+    ],
+    [
+      "composition",
+      "\\b(composition|framing|staging|perspective|depth of field|bokeh|panel layout|panel borders|negative space|scale|background separation|silhouette readability|silhouettes for scale)\\b"
+    ],
+    [
+      "linework",
+      "\\b(lineart|line art|linework|line weight|outlines?|contours?|inking|inkwork|ligne claire|construction strokes|underdrawing|sketch lines)\\b"
+    ],
+    [
+      "texture",
+      "\\b(halftone|dithering|grain|print texture|paper texture|brush strokes|dry.brush|surface texture|analog texture|film damage|ink registration|scratches)\\b"
+    ],
+    [
+      "light",
+      "\\b(lighting|backlight|rim light|illumination|highlights|glow|bloom|available light|firelight|natural light|haze)\\b"
+    ],
+    [
+      "shading",
+      "\\b(shading|shadows?|chiaroscuro|gradients?|tonal transitions|tonal separation|contrast|airbrush shading|modeling within lit areas)\\b"
+    ],
+    [
+      "color",
+      "\\b(colors?|colours?|palette|pigments?|saturation|sepia|color grading|monochrome|black and white|chromatic)\\b"
+    ],
+    [
+      "ornament",
+      "\\b(ornament|ornamental|arabesques|filigree|motifs|patterns|decorative framing|decorative rhythm)\\b"
+    ],
+    [
+      "stylization",
+      "\\b(anatomy|proportions|facial features|facial planes|facial identity|anime eyes|nose|face|head|hair masses|hair locks|stylization|deformation)\\b"
+    ],
+    [
+      "medium",
+      "\\b(watercolor|gouache|oil paint|ink washes|ink.and.wash|brushwork|pencil|woodblock|cel animation|dry brush)\\b"
+    ],
+    [
+      "rendering",
+      "\\b(realism|realistic|photorealism|photorealistic|rendering|modeling|volume|volumetry|plastic skin|materials|surfaces|cgi|airbrushing)\\b"
+    ],
+    [
+      "finish",
+      "\\b(detail|finish|polish|sharpness|sharpening|retouching|blur|readability|clarity)\\b"
+    ],
+    [
+      "language",
+      "\\b(anime|manga|comic|illustration|photography|art nouveau|japonisme|surrealist|cartoon|pulp|graphic novel)\\b"
+    ]
+  ]
+}

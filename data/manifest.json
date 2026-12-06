@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": "0.1.0",
+  "categories": "data/categories.json",
+  "families": "data/families.json",
+  "styles": [
+    "data/styles/canonical.json"
+  ],
+  "tags": [
+    "data/tags/catalog.json"
+  ],
+  "profiles": "data/profiles/catalog.json",
+  "legacy": "data/styles/legacy-presets.json"
+}
