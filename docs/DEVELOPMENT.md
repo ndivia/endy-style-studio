@@ -1,6 +1,6 @@
-# ENDY Style Studio — 0.1.0 DEV
+# ENDY Style Studio — development notes
 
-Static browser app, no build step or external runtime dependencies. Serve the repository root over HTTP (e.g. `python -m http.server 8000`) and open http://localhost:8000. GitHub Pages can serve the root after explicit activation. Do not merge to main before user testing.
+Static browser app, no build step or external runtime dependencies. Serve the repository root over HTTP (e.g. `python -m http.server 8000`) and open http://localhost:8000. GitHub Pages can serve the root after explicit activation. Development now uses the single main branch; test incremental changes before treating them as stable.
 
 ## Library
 The manifest points to independent versioned JSON resources. Adding categories, families, styles, tags and supported output profiles requires data edits, not changes to the editor. Canonical preset definitions use readable IDs and retain legacy IDs; original formulas and metadata are archived locally in data/styles/legacy-presets.json. Old preview URLs are historical metadata only: the UI loads local assets/style-previews/<style_id>.webp, falling back to a local SVG. No dependency on the old site at runtime.
@@ -21,3 +21,6 @@ Run `node --test tests/core.test.mjs` with Node.js. Then serve over HTTP and man
 
 ## Visual Style Atlas (0.2.0 development)
 The Visual tab is an optional presentation of the same official tag pool. The manifest's atlas path loads `data/atlas/catalog.json` independently; invalid or unavailable atlas data falls back to the full Tags tab. The first collection contains 12 curated families / 41 existing tag references across 8 visual categories. Each option has an explanatory label, text, and schematic degree. Intensity/spectrum groups offer a discrete range as a navigation shortcut; variants/modifiers use independent choices. Choosing a sample only changes the preview; explicitly adding to Positive or Negative updates the workspace. No implicit removals, weights, style changes or model-dependent claims. Reference images show complete canonical styles where the exact tag appears in positive definitions. SVGs are educational schematics, not generated previews. New families/options using existing renderer types can be added in JSON; entirely new renderer types require a rendering module update. The complete original tag catalog remains accessible. Mobile interaction and generation accuracy are not yet tested.
+
+## Master Architecture
+See [Architecture alignment — 2026-12-06](ARCHITECTURE.md) for the updated scope and integration boundaries. This checkpoint does not change runtime behavior or existing data.
