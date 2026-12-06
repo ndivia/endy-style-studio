@@ -10,5 +10,6 @@
     "data/tags/catalog.json"
   ],
   "profiles": "data/profiles/catalog.json",
-  "legacy": "data/styles/legacy-presets.json"
+  "legacy": "data/styles/legacy-presets.json",
+  "atlas": "data/atlas/catalog.json"
 }

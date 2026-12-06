@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "line_weight",
+      "category": "Linework",
+      "label": "Line weight",
+      "type": "intensity",
+      "renderer": "line",
+      "description": "Change the thickness of drawn contours.",
+      "options": [
+        {
+          "label": "Thin",
+          "tag": "elegant_thin_lineart",
+          "description": "Fine contours with little visual weight.",
+          "degree": 0
+        },
+        {
+          "label": "Defined",
+          "tag": "refined_visible_outlines",
+          "description": "Clearly visible, refined contours.",
+          "degree": 0.33
+        },
+        {
+          "label": "Bold",
+          "tag": "bold_outlines",
+          "description": "Strong contours that emphasize shape.",
+          "degree": 0.66
+        },
+        {
+          "label": "Heavy",
+          "tag": "heavy_black_outlines",
+          "description": "Very thick black contours; can dominate the illustration.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "line_character",
+      "category": "Linework",
+      "label": "Contour character",
+      "type": "variants",
+      "renderer": "line_character",
+      "description": "Choose a character of line, rather than a strength.",
+      "options": [
+        {
+          "label": "Fine",
+          "tag": "controlled_fine_linework",
+          "description": "Controlled, delicate drawn lines.",
+          "degree": 0
+        },
+        {
+          "label": "Variable",
+          "tag": "precise_variable_weight_lineart",
+          "description": "Thickness varies to emphasize structure.",
+          "degree": 0.5
+        },
+        {
+          "label": "Expressive ink",
+          "tag": "expressive_black_ink_linework",
+          "description": "Expressive dark ink strokes.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "cel",
+      "category": "Shading",
+      "label": "Cel shading",
+      "type": "intensity",
+      "renderer": "cel",
+      "description": "Explore the definition and prominence of graphic shadow shapes.",
+      "options": [
+        {
+          "label": "Restrained",
+          "tag": "restrained_cel_shading",
+          "description": "A limited amount of graphic shading.",
+          "degree": 0
+        },
+        {
+          "label": "Soft",
+          "tag": "soft_cel_shading",
+          "description": "Softer transitions around graphic shadows.",
+          "degree": 0.33
+        },
+        {
+          "label": "Hard",
+          "tag": "hard_edged_cel_shadows",
+          "description": "Clearly separated, sharp shadow boundaries.",
+          "degree": 0.66
+        },
+        {
+          "label": "Dominant",
+          "tag": "dominant_hard_edged_cel_shadows",
+          "description": "Hard-edged shadow shapes dominate the rendering.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "tonal",
+      "category": "Shading",
+      "label": "Tonal modeling",
+      "type": "intensity",
+      "renderer": "tonal",
+      "description": "Gradual transitions help describe volume.",
+      "options": [
+        {
+          "label": "Subtle",
+          "tag": "subtle_tonal_gradients",
+          "description": "Gentle changes of tone.",
+          "degree": 0
+        },
+        {
+          "label": "Controlled",
+          "tag": "controlled_tonal_transitions",
+          "description": "Deliberately controlled tonal transitions.",
+          "degree": 0.5
+        },
+        {
+          "label": "Rich",
+          "tag": "rich_tonal_shading",
+          "description": "A richer range of tones and dimensional shading.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "chiaroscuro",
+      "category": "Shading",
+      "label": "Chiaroscuro",
+      "type": "intensity",
+      "renderer": "chiaroscuro",
+      "description": "Use light and dark masses to shape volume and drama.",
+      "options": [
+        {
+          "label": "Gentle",
+          "tag": "gentle_chiaroscuro",
+          "description": "Soft separation of lit and shaded areas.",
+          "degree": 0
+        },
+        {
+          "label": "Refined",
+          "tag": "refined_chiaroscuro",
+          "description": "Controlled interplay of light and dark.",
+          "degree": 0.5
+        },
+        {
+          "label": "Dramatic",
+          "tag": "dramatic_chiaroscuro",
+          "description": "Strong visual contrast between light and shadow.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "realism",
+      "category": "Rendering",
+      "label": "Dimensional / realistic rendering",
+      "type": "spectrum",
+      "renderer": "realism",
+      "description": "Compare illustrative volume with selective and photographic realism.",
+      "options": [
+        {
+          "label": "Dimensional",
+          "tag": "selective_dimensional_modeling",
+          "description": "Volume is selectively modeled within the illustration.",
+          "degree": 0
+        },
+        {
+          "label": "Selective realism",
+          "tag": "selective_realistic_modeling",
+          "description": "Realistic modeling in selected areas without requiring a fully photographic image.",
+          "degree": 0.5
+        },
+        {
+          "label": "Photorealistic",
+          "tag": "photorealistic_rendering",
+          "description": "Rendering aimed at a photographic appearance.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "saturation",
+      "category": "Color",
+      "label": "Color saturation",
+      "type": "intensity",
+      "renderer": "saturation",
+      "description": "Compare chromatic intensity independently of the shading technique.",
+      "options": [
+        {
+          "label": "Low",
+          "tag": "low_saturation",
+          "description": "Reduced intensity of colors.",
+          "degree": 0
+        },
+        {
+          "label": "Muted",
+          "tag": "muted_colors",
+          "description": "Subdued colors.",
+          "degree": 0.25
+        },
+        {
+          "label": "Saturated",
+          "tag": "saturated_local_colors",
+          "description": "Vivid colors of individual objects.",
+          "degree": 0.6
+        },
+        {
+          "label": "Extreme",
+          "tag": "extreme_saturation",
+          "description": "Very intense colors.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "halftone",
+      "category": "Texture & Print",
+      "label": "Halftone",
+      "type": "intensity",
+      "renderer": "halftone",
+      "description": "Printed dot patterns create texture and tonal variation.",
+      "options": [
+        {
+          "label": "Subtle",
+          "tag": "subtle_halftone_grain",
+          "description": "A light printed dot texture.",
+          "degree": 0
+        },
+        {
+          "label": "Integrated",
+          "tag": "integrated_halftone_textures",
+          "description": "Halftone integrated into the illustration.",
+          "degree": 0.33
+        },
+        {
+          "label": "Pronounced",
+          "tag": "pronounced_halftone_dots",
+          "description": "Clearly visible printed dots.",
+          "degree": 0.66
+        },
+        {
+          "label": "Heavy",
+          "tag": "heavy_halftone",
+          "description": "Dense or prominent halftone texture.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "brush",
+      "category": "Texture & Print",
+      "label": "Brushwork",
+      "type": "intensity",
+      "renderer": "brush",
+      "description": "Explore the visibility and expressiveness of brush marks.",
+      "options": [
+        {
+          "label": "Delicate",
+          "tag": "delicate_brushwork",
+          "description": "Small, restrained brush marks.",
+          "degree": 0
+        },
+        {
+          "label": "Rich",
+          "tag": "rich_brushwork",
+          "description": "A more developed painted surface.",
+          "degree": 0.5
+        },
+        {
+          "label": "Expressive",
+          "tag": "expressive_painterly_brushwork",
+          "description": "Visible, expressive painted marks.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "medium",
+      "category": "Medium",
+      "label": "Paint and ink",
+      "type": "variants",
+      "renderer": "medium",
+      "description": "Alternative media appearances, not a hierarchy.",
+      "options": [
+        {
+          "label": "Watercolor",
+          "tag": "watercolor_like_textures",
+          "description": "Translucent watercolor-like textures.",
+          "degree": 0
+        },
+        {
+          "label": "Gouache",
+          "tag": "matte_gouache_texture",
+          "description": "Matte, opaque painted areas.",
+          "degree": 0.33
+        },
+        {
+          "label": "Oil",
+          "tag": "subtle_oil_paint_texture",
+          "description": "Subtle oil-painted surface texture.",
+          "degree": 0.66
+        },
+        {
+          "label": "Ink wash",
+          "tag": "translucent_ink_washes",
+          "description": "Translucent washes of ink.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "category": "Light Rendering",
+      "label": "Light accents",
+      "type": "modifiers",
+      "renderer": "light",
+      "description": "Independent lighting effects that may be combined.",
+      "options": [
+        {
+          "label": "Rim light",
+          "tag": "rim_lighting",
+          "description": "Light traces the outer silhouette.",
+          "degree": 0
+        },
+        {
+          "label": "Volumetric",
+          "tag": "volumetric_lighting",
+          "description": "Light appears to pass through an atmospheric volume.",
+          "degree": 0.5
+        },
+        {
+          "label": "Bloom",
+          "tag": "controlled_bloom",
+          "description": "A restrained glow around bright areas.",
+          "degree": 1
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "category": "Special Effects",
+      "label": "Graphic accents",
+      "type": "modifiers",
+      "renderer": "effects",
+      "description": "Local visual effects that may be layered over a style.",
+      "options": [
+        {
+          "label": "Ink splashes",
+          "tag": "ink_splashes",
+          "description": "Scattered ink marks.",
+          "degree": 0
+        },
+        {
+          "label": "Chroma accent",
+          "tag": "one_selective_accent_color",
+          "description": "One intentionally selected accent color.",
+          "degree": 0.5
+        },
+        {
+          "label": "Motion trails",
+          "tag": "localized_motion_blur_in_the_trails",
+          "description": "Blur localized to motion trails.",
+          "degree": 1
+        }
+      ]
+    }
+  ]
+}
