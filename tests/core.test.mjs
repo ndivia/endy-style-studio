@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {matches,emptyStyle,loadStyle,addTag,removeTag,makeOutput,validateData,exportStyle,validateImport} from '../js/core.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../data/'+p,import.meta.url),'utf8'));
+const c=read('categories.json'),f=read('families.json'),s=read('styles/canonical.json'),t=read('tags/catalog.json'),p=read('profiles/catalog.json'),l=read('styles/legacy-presets.json');
+const tags=new Map(t.map(x=>[x.id,x])),legacy=new Map(l.map(x=>[x.id,x]));
+test('all migrated presets and tag references are valid',()=>{validateData(c,f,s,t,p,l);assert.equal(s.length,62);assert.equal(t.length,947);for(const a of s){const b=legacy.get(a.legacyId);for(const k of ['positive','negative'])assert.deepEqual(a[k].map(id=>tags.get(id).label),b[k].split(',').map(x=>x.trim()).filter(Boolean));}});
+test('canonical match disappears and returns on negative edit',()=>{const a=s[0],w=loadStyle(emptyStyle(),a),id=w.negative[0],edit=removeTag(w,id,'negative');assert(matches(w,s).includes(a));assert(!matches(edit,s).includes(a));assert(matches(addTag(edit,id,'negative'),s).includes(a));});
+test('mix and move do not mutate source',()=>{const a=s[0],b=s[1],w=loadStyle(loadStyle(emptyStyle(),a),b,true),id=w.positive[0],m=addTag(w,id,'negative','positive');assert(w.positive.includes(id));assert(!m.positive.includes(id));assert(m.negative.includes(id));assert(a.positive.includes(id));});
+test('model switch preserves definition and original formula',()=>{const a=s[0],w=loadStyle(emptyStyle(),a),before=JSON.stringify(w);const tag=makeOutput(w,p.find(x=>x.id==='illustrious'),a,legacy,tags);assert.equal(tag.positive,legacy.get(a.legacyId).positive);assert.equal(tag.negative,legacy.get(a.legacyId).negative);const k=makeOutput(w,p.find(x=>x.id==='krea2'),a,legacy,tags);assert.equal(k.negative,'');assert.equal(k.omitted,w.negative.length);assert.equal(JSON.stringify(w),before);});
+test('draft contains portable tag definitions and rejects wrong protocol',()=>{const w=loadStyle(emptyStyle(),s[0]);const data=exportStyle(w,tags);assert(validateImport(data).has(w.positive[0]));assert.throws(()=>validateImport({format:'ENDY Card'}));});
+test('dedicated profile only applies to matching revision and exact match',()=>{const a=s[0],w=loadStyle(emptyStyle(),a);const profile={...p[2],dedicated:{[a.id]:{styleRevision:a.revision,positive:'Calibrated sample'}}};assert.equal(makeOutput(w,profile,a,legacy,tags).positive,'Calibrated sample');assert.notEqual(makeOutput(removeTag(w,w.positive[0],'positive'),profile,null,legacy,tags).positive,'Calibrated sample');});
