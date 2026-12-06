@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {matches,emptyStyle,loadStyle,addTag,removeTag,makeOutput,validateData,exportStyle,validateImport} from '../js/core.mjs';
+import {matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,validateData,exportStyle,validateImport} from '../js/core.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/'+p,import.meta.url),'utf8'));
 const c=read('categories.json'),f=read('families.json'),s=read('styles/canonical.json'),t=read('tags/catalog.json'),p=read('profiles/catalog.json'),l=read('styles/legacy-presets.json');
 const tags=new Map(t.map(x=>[x.id,x])),legacy=new Map(l.map(x=>[x.id,x]));
@@ -11,3 +11,6 @@ test('mix and move do not mutate source',()=>{const a=s[0],b=s[1],w=loadStyle(lo
 test('model switch preserves definition and original formula',()=>{const a=s[0],w=loadStyle(emptyStyle(),a),before=JSON.stringify(w);const tag=makeOutput(w,p.find(x=>x.id==='illustrious'),a,legacy,tags);assert.equal(tag.positive,legacy.get(a.legacyId).positive);assert.equal(tag.negative,legacy.get(a.legacyId).negative);const k=makeOutput(w,p.find(x=>x.id==='krea2'),a,legacy,tags);assert.equal(k.negative,'');assert.equal(k.omitted,w.negative.length);assert.equal(JSON.stringify(w),before);});
 test('draft contains portable tag definitions and rejects wrong protocol',()=>{const w=loadStyle(emptyStyle(),s[0]);const data=exportStyle(w,tags);assert(validateImport(data).has(w.positive[0]));assert.throws(()=>validateImport({format:'ENDY Card'}));});
 test('dedicated profile only applies to matching revision and exact match',()=>{const a=s[0],w=loadStyle(emptyStyle(),a);const profile={...p[2],dedicated:{[a.id]:{styleRevision:a.revision,positive:'Calibrated sample'}}};assert.equal(makeOutput(w,profile,a,legacy,tags).positive,'Calibrated sample');assert.notEqual(makeOutput(removeTag(w,w.positive[0],'positive'),profile,null,legacy,tags).positive,'Calibrated sample');});
+
+test('toggle controls add and remove independently on both sides',()=>{const id=t[0].id,w=emptyStyle(),pos=toggleTag(w,id,'positive'),both=toggleTag(pos,id,'negative'),neg=toggleTag(both,id,'positive'),none=toggleTag(neg,id,'negative');assert.deepEqual(pos.positive,[id]);assert.deepEqual(both.negative,[id]);assert.deepEqual(both.positive,[id]);assert.deepEqual(neg.positive,[]);assert.deepEqual(neg.negative,[id]);assert.deepEqual(none,w);assert.deepEqual(w.positive,[]);assert.equal(toggleTag(w,id,'invalid'),w);});
+test('toggle restores exact canonical membership',()=>{const a=s[0],w=loadStyle(emptyStyle(),a),id=w.positive[0],edit=toggleTag(w,id,'positive');assert(!matches(edit,s).includes(a));assert(matches(toggleTag(edit,id,'positive'),s).includes(a));});

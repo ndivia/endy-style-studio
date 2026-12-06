@@ -18,6 +18,10 @@ export function addTag(work,id,side,from=null){
  next[side]=unique([...next[side],id]);return next;
 }
 export const removeTag=(work,id,side)=>({...work,[side]:work[side].filter(x=>x!==id)});
+export function toggleTag(work,id,side){
+ if(!sides.includes(side))return work;
+ return work[side].includes(id)?removeTag(work,id,side):addTag(work,id,side);
+}
 export function makeOutput(work,profile,matched,legacyById,tagMap,convert=false){
  const dedicated=matched&&profile.dedicated?.[matched.id];
  if(dedicated&&dedicated.styleRevision===matched.revision&&typeof dedicated.positive==='string'&&(profile.negative!=='separate'||typeof dedicated.negative==='string')&&!convert)

@@ -74,13 +74,13 @@ export function createAtlas(root,data,api){
   detail.append(samples);
   if((g.type==='intensity'||g.type==='spectrum')&&g.options.length>1){range.addEventListener('input',()=>selectIndex(Number(range.value)));detail.append(range);}
   detail.append(selected);
-  const controls=node('div',null,'atlas-add');for(const side of ['positive','negative']){const b=btn(side==='positive'?'+ Positive':'− Negative',()=>{if(currentTag)api.add(currentTag,side);});addButtons.push([side,b]);controls.append(b);}detail.append(controls);
+  const controls=node('div',null,'atlas-add');for(const side of ['positive','negative']){const b=btn(side==='positive'?'+ Positive':'− Negative',()=>{if(currentTag)api.toggle(currentTag,side);});addButtons.push([side,b]);controls.append(b);}detail.append(controls);
   const more=btn('Find tag in full pool',()=>api.showTags(currentTag),'small');detail.append(more);
   const related=node('div');detail.append(related);
   selectIndex(selections.get(g.id));
  }
  function renderRelated(id,container){container.replaceChildren();const styles=api.styles.filter(s=>s.positive.includes(id)).slice(0,3);if(!styles.length)return;container.append(node('p','Used in these styles · context, not isolated effect','muted'));const row=node('div',null,'atlas-related');for(const s of styles){const fig=node('figure'),img=node('img');img.src=s.preview;img.alt=s.name;img.loading='lazy';img.addEventListener('error',()=>{img.src='assets/style-previews/placeholder.svg'},{once:true});fig.append(img,node('figcaption',s.name));row.append(fig);}container.append(row);}
- function syncButtons(){const w=api.getWork();for(const [side,b] of addButtons){const inSide=w[side].includes(currentTag);b.disabled=inSide;b.classList.toggle('in',inSide);b.textContent=inSide?(side==='positive'?'✓ Positive':'✓ Negative'):(side==='positive'?'+ Positive':'− Negative');}}
+ function syncButtons(){const w=api.getWork();for(const [side,b] of addButtons){const inSide=w[side].includes(currentTag);b.disabled=false;b.classList.toggle('in',inSide);b.setAttribute('aria-pressed',String(inSide));b.setAttribute('aria-label',side+' membership');b.title=(inSide?'Remove from ':'Add to ')+side;b.textContent=inSide?(side==='positive'?'✓ Positive':'✓ Negative'):(side==='positive'?'+ Positive':'− Negative');}}
  filterSelect.onchange=()=>{filter=filterSelect.value;groupList();renderDetail();};
  groupList();renderDetail();
  return {sync(){syncButtons();api.count(groups.filter(g=>!filter||g.category===filter).reduce((n,g)=>n+g.options.length,0));}};
