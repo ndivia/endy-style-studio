@@ -29,3 +29,10 @@
 .atlas-related figcaption{font-size:10px;color:var(--muted);overflow-wrap:anywhere}
 .atlas-family:focus-visible,.atlas-choice:focus-visible{outline-offset:1px}
 @media(max-width:650px){.atlas-family-grid{max-height:260px;grid-template-columns:repeat(3,minmax(0,1fr))}.atlas-family{min-height:80px}.atlas-choice,.atlas-add button{min-height:44px}.atlas-range{min-height:35px}.atlas-choice .sample{height:80px}}
+
+/* Give the main style preview more room on desktop without changing mobile. */
+@media (min-width:1001px){
+ .workspace .preview-row{gap:18px}
+ .workspace .preview-row img{width:clamp(144px,42%,220px);flex-shrink:0;height:auto;object-fit:contain;background:var(--bg)}
+ .workspace .preview-row>div{min-width:0;overflow-wrap:anywhere}
+}
