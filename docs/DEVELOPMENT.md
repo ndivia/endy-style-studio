@@ -24,3 +24,6 @@ The Visual tab is an optional presentation of the same official tag pool. The ma
 
 ## Master Architecture
 See [Architecture alignment — 2026-12-07](ARCHITECTURE.md) for the revised Card scope and integration boundaries. This checkpoint does not change runtime behavior or existing data.
+
+## Canonical preview standard — 2026-12-07
+New style preview images use the Perchance portrait resolution **512 × 768 px (2:3)**, saved in the existing `assets/style-previews/` directory using the existing style IDs. Library thumbnails, Workspace previews and Atlas canonical reference images share a 2:3 display frame with `object-fit: contain` so older images are not stretched or cropped. Older assets remain unchanged and may have empty margins until replaced. Schematic Atlas SVG effect samples are independent and retain their original format.
