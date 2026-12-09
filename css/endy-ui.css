@@ -1,0 +1,46 @@
+/* ENDY Unified UI Standard 1.0 — structural preparation only.
+   Existing Studio colors, fonts, logo and working area remain authoritative. */
+:root{--endy-shell-max:1750px;--endy-shell-gutter:20px}
+header.endy-header{display:block;padding:0}
+.endy-header-inner{max-width:var(--endy-shell-max);margin:0 auto;padding:10px var(--endy-shell-gutter) 0;min-width:0}
+.endy-header-top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;min-width:0}
+.endy-header-top .brand{justify-self:center;grid-column:2;min-width:0;text-align:center;gap:8px}
+.endy-header-top .mark{flex-shrink:0}
+.endy-header-top .header-end{grid-column:1;grid-row:1;justify-self:start}
+.endy-header-top .header-end button{min-width:44px;min-height:44px}
+.endy-header-top .version{display:block}
+header .studio-switcher{grid-column:3;justify-self:end;display:flex;align-items:center;gap:3px;flex-wrap:nowrap;max-width:100%}
+header .studio-switcher .tool-icon{width:44px;height:44px;display:grid;place-items:center;color:var(--accent);text-decoration:none;border:1px solid transparent;border-radius:8px;flex-shrink:0}
+header .studio-switcher a.tool-icon:hover,header .studio-switcher a.tool-icon:focus-visible{background:var(--bg);border-color:var(--accent);outline-offset:2px}
+header .studio-switcher a.tool-icon:focus-visible{outline:2px solid var(--accent)}
+header .studio-switcher .studio-current{color:var(--accent);background:var(--accent-bg);border-color:var(--accent);cursor:default}
+header .studio-switcher .tool-icon>svg{display:block;width:22px;height:22px;min-width:22px;min-height:22px;flex-shrink:0;visibility:visible;opacity:1}
+.endy-local-nav{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3px;margin-top:4px;min-width:0}
+.endy-local-nav a{min-height:44px;display:flex;align-items:center;justify-content:center;padding:0 12px;color:var(--muted);text-decoration:none;border:1px solid transparent;border-radius:8px;font-size:12px}
+.endy-local-nav a:hover,.endy-local-nav a:focus-visible{color:var(--accent);border-color:var(--accent)}
+.endy-local-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+main,.endy-footer{max-width:var(--endy-shell-max);margin-inline:auto}
+main{padding-inline:var(--endy-shell-gutter)}
+.endy-footer{padding-inline:var(--endy-shell-gutter)}
+@media(max-width:850px){
+ .endy-header-top{grid-template-columns:44px minmax(0,1fr) 44px;row-gap:4px}
+ .endy-header-top .brand{grid-column:1/-1;grid-row:1}
+ .endy-header-top .header-end{grid-column:1;grid-row:2}
+ header .studio-switcher{grid-column:2/4;grid-row:2;justify-self:end}
+}
+@media(max-width:650px){
+ :root{--endy-shell-gutter:10px}
+ .endy-header-inner{padding-top:8px}
+ .endy-header-top .brand h1{font-size:18px}
+ .endy-header-top .brand .mark{width:36px;height:36px}
+ .endy-local-nav a{padding-inline:8px}
+ .studio{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+ header .studio-switcher{gap:0}
+ header .studio-switcher .tool-icon{width:40px;height:44px}
+}
+@media(max-width:290px){
+ header .studio-switcher{flex-wrap:wrap;justify-content:flex-end}
+ .endy-header-top .brand h1{overflow-wrap:anywhere}
+}
