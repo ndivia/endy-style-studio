@@ -1,0 +1,19 @@
+/* Shared ENDY banner slot — reusable across independent Studios.
+   Dormant until the hidden attribute is removed. No asset or palette is assigned. */
+.endy-banner[hidden]{display:none!important}
+header:has(>.endy-banner:not([hidden])){flex-wrap:wrap}
+.endy-banner:not([hidden]){
+ display:block;
+ flex:0 0 100%;
+ width:100%;
+ min-width:0;
+ max-width:100%;
+ overflow:hidden;
+}
+.endy-banner picture,.endy-banner img{
+ display:block;
+ width:100%;
+ max-width:100%;
+ height:auto;
+}
+.endy-banner img{object-fit:contain}
