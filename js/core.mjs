@@ -52,3 +52,16 @@ export function validateImport(data){
  for(const k of sides)if(!Array.isArray(data.style[k])||data.style[k].length>5000||data.style[k].some(id=>!defs.has(id)))throw Error('Invalid '+k+' tags');
  return defs;
 }
+
+export function mergePersonalLibrary(current,incoming,officialTags,officialStyles,categories){
+ if(incoming?.format!=='ENDY Style personal library'||incoming.version!==1||!Array.isArray(incoming.styles)||!Array.isArray(incoming.tags))throw Error('Invalid personal library backup');
+ const cats=new Set(categories.map(c=>c.id)), officialTagIds=new Set(officialTags.map(t=>t.id)),officialStyleIds=new Set(officialStyles.map(s=>s.id));
+ const tags=new Map(current.tags.map(t=>[t.id,t])),styles=new Map(current.styles.map(s=>[s.id,s]));
+ const same=(a,b)=>{if(a===b)return true;if(!a||!b||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false;const keys=Object.keys(a);return keys.length===Object.keys(b).length&&keys.every(k=>Object.prototype.hasOwnProperty.call(b,k)&&same(a[k],b[k]));};
+ const merge=(map,entry)=>{if(map.has(entry.id)&&!same(map.get(entry.id),entry))throw Error('Conflicting library ID: '+entry.id);map.set(entry.id,entry);};
+ const validId=id=>typeof id==='string'&&id.length>0&&id.length<=700;
+ for(const t of incoming.tags){if(!t||!validId(t.id)||!t.id.startsWith('custom_')||officialTagIds.has(t.id)||typeof t.label!=='string'||!t.label.trim()||t.label.length>500||!cats.has(t.category)||t.custom!==true||!Array.isArray(t.aliases)||t.aliases.some(a=>typeof a!=='string'))throw Error('Invalid personal tag');merge(tags,t);}
+ const available=new Set([...officialTagIds,...tags.keys()]);
+ for(const s of incoming.styles){if(!s||!validId(s.id)||!s.id.startsWith('custom_')||officialStyleIds.has(s.id)||typeof s.name!=='string'||!s.name.trim()||s.name.length>160||!Array.isArray(s.derivedFrom)||s.derivedFrom.some(id=>!validId(id))||!Array.isArray(s.familyIds)||s.familyIds.some(id=>!validId(id))||sides.some(k=>!Array.isArray(s[k])||s[k].some(id=>!available.has(id))))throw Error('Invalid personal style or missing tag');merge(styles,s);}
+ return {styles:[...styles.values()],tags:[...tags.values()]};
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.2.0",
+  "libraryVersion": "0.3.0",
   "categories": "data/categories.json",
   "families": "data/families.json",
   "styles": [

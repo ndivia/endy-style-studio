@@ -1,0 +1,2 @@
+title = ENDY Creative Studio — Style
+ai = {import:ai-text-plugin}

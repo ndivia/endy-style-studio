@@ -1,5 +1,5 @@
 import {validateData} from './core.mjs';
-async function json(path){const res=await fetch(new URL(path,document.baseURI),{cache:'no-cache'});if(!res.ok)throw Error('Cannot load '+path+' ('+res.status+')');return res.json()}
+async function json(path){const res=await fetch(new URL(path,globalThis.endyStyleResourceBase||document.baseURI),{cache:'no-cache'});if(!res.ok)throw Error('Cannot load '+path+' ('+res.status+')');return res.json()}
 export async function loadLibrary(){
  const m=await json('data/manifest.json');if(m.schemaVersion!==1)throw Error('Unsupported library schema');
  const [categories,families,styles,tags,profiles,legacy]=await Promise.all([json(m.categories),json(m.families),Promise.all(m.styles.map(json)).then(x=>x.flat()),Promise.all(m.tags.map(json)).then(x=>x.flat()),json(m.profiles),json(m.legacy)]);
