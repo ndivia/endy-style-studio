@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,validateData,exportStyle,validateImport,mergePersonalLibrary} from '../js/core.mjs';
+import {matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,validateData,exportStyle,validateImport,mergePersonalLibrary,tagVisible,sameImportedTag} from '../js/core.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/'+p,import.meta.url),'utf8'));
 const c=read('categories.json'),f=read('families.json'),s=read('styles/canonical.json'),t=read('tags/catalog.json'),p=read('profiles/catalog.json'),l=read('styles/legacy-presets.json');
 const tags=new Map(t.map(x=>[x.id,x])),legacy=new Map(l.map(x=>[x.id,x]));
@@ -17,3 +17,6 @@ test('toggle restores exact canonical membership',()=>{const a=s[0],w=loadStyle(
 
 test('equivalent outputs have two profiles',()=>{assert.equal(p.length,2);assert.deepEqual(p.map(x=>[x.format,x.negative]),[['tags','separate'],['natural','omit']]);});
 test('personal library backup merges without mutating or overwriting existing records',()=>{const tag={id:'custom_a',label:'Custom ink',category:'other',aliases:[],custom:true};const style={...emptyStyle(),name:'Mine',id:'custom_s',positive:[tag.id],familyIds:[]};const backup={format:'ENDY Style personal library',version:1,tags:[tag],styles:[style]},current={styles:[],tags:[]};const next=mergePersonalLibrary(current,backup,t,s,c);assert.deepEqual(next,{tags:[tag],styles:[style]});assert.deepEqual(current,{styles:[],tags:[]});assert.deepEqual(mergePersonalLibrary(next,backup,t,s,c),next);assert.throws(()=>mergePersonalLibrary(next,{...backup,tags:[{...tag,label:'Changed'}]},t,s,c));assert.throws(()=>mergePersonalLibrary(current,{...backup,tags:[]},t,s,c));});
+
+test('scope review preserves all tag identities and keeps legacy opt-in',()=>{for(const tag of t){assert(['artistic','mixed','legacy','review'].includes(tag.scope));assert.equal(tagVisible(tag,'all'),true);assert.equal(tagVisible(tag),tag.scope!=='legacy');assert.equal(tagVisible(tag,'legacy'),tag.scope==='legacy');if(tag.previousCategory)assert(sameImportedTag(tag,{id:tag.id,label:tag.label},tag.previousCategory));}const a=t.find(x=>x.previousCategory);assert(a);assert(!sameImportedTag(a,{id:a.id,label:'different'},a.previousCategory));assert(tagVisible({custom:true}));});
+test('all atlas options stay available in the default style scope',()=>{for(const g of read('atlas/catalog.json').groups)for(const o of g.options)assert(tagVisible(tags.get(o.tag)));});

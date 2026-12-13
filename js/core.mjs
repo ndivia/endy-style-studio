@@ -2,6 +2,8 @@
 export const unique = xs => [...new Set(xs)];
 export const slug = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_+|_+$/g,'') || 'element';
 export const sides = ['positive','negative'];
+export const tagVisible = (tag,scope='style') => scope==='all'||(scope==='legacy'?tag.scope==='legacy':tag.scope!=='legacy');
+export const sameImportedTag = (existing, incoming, category) => !!existing && existing.label===incoming.label && (existing.category===category || (!existing.custom && existing.previousCategory===category));
 export const normalize = s => String(s).trim().toLowerCase().replace(/\s+/g,' ');
 export const sameTags = (a,b) => a.length===b.length && new Set(a).size===new Set(b).size && a.every(x=>b.includes(x));
 export const matches = (work,styles) => styles.filter(s=>sides.every(k=>sameTags(work[k],s[k])));
