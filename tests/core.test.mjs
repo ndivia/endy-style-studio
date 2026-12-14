@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,validateData,exportStyle,validateImport,mergePersonalLibrary,tagVisible,sameImportedTag} from '../js/core.mjs';
+import {matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,validateData,exportStyle,validateImport,mergePersonalLibrary,tagVisible,sameImportedTag,emptyStyleCard,styleCardDraft,makeStyleCard,projectStyleCard} from '../js/core.mjs';
 const read=p=>JSON.parse(readFileSync(new URL('../data/'+p,import.meta.url),'utf8'));
 const c=read('categories.json'),f=read('families.json'),s=read('styles/canonical.json'),t=read('tags/catalog.json'),p=read('profiles/catalog.json'),l=read('styles/legacy-presets.json');
 const tags=new Map(t.map(x=>[x.id,x])),legacy=new Map(l.map(x=>[x.id,x]));
@@ -20,3 +20,26 @@ test('personal library backup merges without mutating or overwriting existing re
 
 test('scope review preserves all tag identities and keeps legacy opt-in',()=>{for(const tag of t){assert(['artistic','mixed','legacy','review'].includes(tag.scope));assert.equal(tagVisible(tag,'all'),true);assert.equal(tagVisible(tag),tag.scope!=='legacy');assert.equal(tagVisible(tag,'legacy'),tag.scope==='legacy');if(tag.previousCategory)assert(sameImportedTag(tag,{id:tag.id,label:tag.label},tag.previousCategory));}const a=t.find(x=>x.previousCategory);assert(a);assert(!sameImportedTag(a,{id:a.id,label:'different'},a.previousCategory));assert(tagVisible({custom:true}));});
 test('all atlas options stay available in the default style scope',()=>{for(const g of read('atlas/catalog.json').groups)for(const o of g.options)assert(tagVisible(tags.get(o.tag)));});
+
+test('native Card compiles original positive and negative and retains selections',()=>{
+ for(const a of s){const w=loadStyle(emptyStyle(),a),card=makeStyleCard(w,tags,p,a,legacy);
+ assert.equal(card.protocolVersion,'1.1');assert.equal(Object.keys(card.character).length,5);
+ assert.equal(card.style.promptContribution.profiles.perchance,legacy.get(a.legacyId).positive);
+ assert.equal(card.style.promptContribution.negativeProfiles.perchance,legacy.get(a.legacyId).negative);
+ assert.deepEqual(styleCardDraft(card),exportStyle(w,tags));
+ assert.deepEqual(card.style.promptContribution.profiles.krea,card.style.promptContribution.profiles.flux);}
+});
+test('editing Style preserves opaque Card data; Send projects only Style',()=>{
+ const w=loadStyle(emptyStyle(),s[0]),base=makeStyleCard(w,tags,p,s[0],legacy);
+ base.character.subject01={future:{keep:[1,2]}};base.idea={opaque:42};base.references={asset:'ref'};base.metadata={test:true};base.futureExtension={untouched:1};
+ base.style.futureField={keep:true};base.style.referenceImage={dataUrl:'data:image/png;base64,AAAA'};
+ const before=JSON.stringify(base),edited=makeStyleCard({...w,name:'Edited'},tags,p,s[0],legacy,{},base);
+ for(const k of ['character','idea','metadata','references','futureExtension'])assert.deepEqual(edited[k],base[k]);
+ assert.deepEqual(edited.style.futureField,base.style.futureField);assert.deepEqual(edited.style.referenceImage,base.style.referenceImage);assert.equal(JSON.stringify(base),before);
+ const send=projectStyleCard(edited);assert.deepEqual(send.style,edited.style);assert.deepEqual(send.character,emptyStyleCard().character);assert.deepEqual(send.idea,{});assert.equal(send.futureExtension,undefined);
+});
+test('Card 1.0 preserves original version and unknown sections, unsupported native data rejected',()=>{
+ const w=loadStyle(emptyStyle(),s[0]);const base={...emptyStyleCard(),protocolVersion:'1.0',character:{original:'opaque'},future:{a:1}};
+ const card=makeStyleCard(w,tags,p,s[0],legacy,{},base);assert.equal(card.protocolVersion,'1.0');assert.deepEqual(card.character,base.character);assert.deepEqual(card.future,base.future);
+ assert.throws(()=>styleCardDraft({...card,protocolVersion:'2.0'}));assert.throws(()=>styleCardDraft({...card,style:{promptContribution:{text:'foo'}}}));assert.throws(()=>makeStyleCard(emptyStyle(),tags,p,null,legacy));
+});

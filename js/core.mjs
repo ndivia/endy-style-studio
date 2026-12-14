@@ -67,3 +67,51 @@ export function mergePersonalLibrary(current,incoming,officialTags,officialStyle
  for(const s of incoming.styles){if(!s||!validId(s.id)||!s.id.startsWith('custom_')||officialStyleIds.has(s.id)||typeof s.name!=='string'||!s.name.trim()||s.name.length>160||!Array.isArray(s.derivedFrom)||s.derivedFrom.some(id=>!validId(id))||!Array.isArray(s.familyIds)||s.familyIds.some(id=>!validId(id))||sides.some(k=>!Array.isArray(s[k])||s[k].some(id=>!available.has(id))))throw Error('Invalid personal style or missing tag');merge(styles,s);}
  return {styles:[...styles.values()],tags:[...tags.values()]};
 }
+
+
+/* Native Style payload in shared ENDY Card 1.0/1.1. No inverse prompt parsing. */
+const styleRecord = v => !!v && typeof v==='object' && !Array.isArray(v);
+const styleClone = v => JSON.parse(JSON.stringify(v));
+export function validateStyleEnvelope(card){
+ if(!styleRecord(card)||!['1.0','1.1'].includes(card.protocolVersion))throw Error('Unsupported ENDY Card version');
+ for(const k of ['metadata','character','idea','style','references'])if(!styleRecord(card[k]))throw Error('Missing/invalid Card section: '+k);
+ if(card.protocolVersion==='1.1')for(let i=1;i<=5;i++)if(!styleRecord(card.character['subject0'+i]))throw Error('Missing/invalid Character field subject0'+i);
+ return card;
+}
+export function emptyStyleCard(){
+ return {protocolVersion:'1.1',metadata:{},character:{subject01:{},subject02:{},subject03:{},subject04:{},subject05:{}},idea:{},style:{},references:{}};
+}
+export function styleCardDraft(card){
+ validateStyleEnvelope(card);
+ const n=card.style.nativeData;
+ if(!styleRecord(n)||n.kind!=='style'||n.schemaVersion!=='0.1.0')throw Error('This Card has no supported native Style selection. No prompt reconstruction performed.');
+ if(!styleRecord(card.style.promptContribution))throw Error('Missing Style prompt contribution');
+ if(!Array.isArray(n.tags))throw Error('Invalid Style tag definitions');
+ const draft={format:'ENDY Style Studio draft',version:1,style:{name:n.name,positive:n.positive,negative:n.negative,derivedFrom:n.derivedFrom},tags:n.tags.map(t=>({id:t.id,label:t.label,category:t.category}))};
+ validateImport(draft);
+ return draft;
+}
+export function makeStyleCard(work,tagMap,profiles,matched,legacyById,settings={},baseCard=null){
+ const draft=exportStyle(work,tagMap);
+ validateImport(draft);
+ if(!work.name.trim()||!work.positive.length)throw Error('Choose a name and at least one positive style tag');
+ const tagProfile=profiles.find(p=>p.format==='tags'&&p.negative==='separate');
+ const naturalProfile=profiles.find(p=>p.format==='natural');
+ if(!tagProfile||!naturalProfile)throw Error('Required output profiles unavailable');
+ const tagsOut=makeOutput(work,tagProfile,matched,legacyById,tagMap,false);
+ const naturalOut=makeOutput(work,naturalProfile,matched,legacyById,tagMap,!!settings.convert);
+ if(!tagsOut.positive.trim())throw Error('Empty Perchance contribution');
+ const card=baseCard?styleClone(validateStyleEnvelope(baseCard)):emptyStyleCard();
+ const old=card.style;
+ if(Object.keys(old).length)styleCardDraft(card);
+ const prior=old.nativeData||{};
+ const previousTags=new Map((prior.tags||[]).map(t=>[t.id,t]));
+ const nativeData={...prior,schemaVersion:'0.1.0',kind:'style',name:work.name.trim(),positive:[...work.positive],negative:[...work.negative],derivedFrom:[...(work.derivedFrom||[])],tags:draft.tags.map(t=>({...previousTags.get(t.id),...t})),canonicalId:matched?.id||null,canonicalRevision:matched?.revision??null};
+ const contribution=old.promptContribution||{};
+ card.style={...old,nativeData,promptContribution:{...contribution,syntax:'perchance',text:tagsOut.positive,negativePrompt:tagsOut.negative,profiles:{...contribution.profiles,perchance:tagsOut.positive,illustrious:tagsOut.positive,krea:naturalOut.positive,flux:naturalOut.positive},negativeProfiles:{...contribution.negativeProfiles,perchance:tagsOut.negative,illustrious:tagsOut.negative,krea:'',flux:''}},referenceImage:old.referenceImage??null,editorSettings:{...old.editorSettings,profile:settings.profile===naturalProfile.id?naturalProfile.id:tagProfile.id,convert:!!settings.convert}};
+ return card;
+}
+export function projectStyleCard(card){
+ validateStyleEnvelope(card);styleCardDraft(card);
+ const next=emptyStyleCard();next.style=styleClone(card.style);return next;
+}

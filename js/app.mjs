@@ -1,8 +1,8 @@
-import {unique,slug,sides,normalize,matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,exportStyle,validateImport,mergePersonalLibrary,tagVisible,sameImportedTag} from './core.mjs';
+import {unique,slug,sides,normalize,matches,emptyStyle,loadStyle,addTag,removeTag,toggleTag,makeOutput,exportStyle,validateImport,mergePersonalLibrary,tagVisible,sameImportedTag,styleCardDraft,makeStyleCard,projectStyleCard} from './core.mjs';
 import {loadLibrary,readPersonal,writePersonal} from './library.mjs';
 import {createAtlas} from './atlas.mjs';
 const $=id=>document.getElementById(id);
-let atlasView=null,poolMode='visual';
+let atlasView=null,poolMode='visual',activeCard=null;
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
 const button=(text,handler,cls)=>{const b=el('button',text,cls);b.type='button';b.addEventListener('click',handler);return b};
 const notice=t=>{$('notice').textContent=t};
@@ -23,6 +23,7 @@ function add(id,side,from=null){if(!tagMap.has(id))return;work=addTag(work,id,si
 function toggle(id,side){if(!tagMap.has(id))return;work=toggleTag(work,id,side);renderWorkspace();}
 function renderWorkspace(){const found=matches(work,lib.styles);matched=found.find(s=>work.derivedFrom.includes(s.id))||found[0]||null;$('match').textContent=matched?'Canonical match · '+matched.name:'Custom style';$('match').classList.toggle('match',!!matched);$('activeTitle').textContent=matched?.name||work.name;$('activeFamilies').textContent=matched?(matched.labels||[]).join(' · '):'';$('origin').textContent=matched?.formulaStatus?'Formula: '+matched.formulaStatus:matched?'Official preset':'Working copy';setPreview(matched);$('genealogy').textContent=work.derivedFrom.map(id=>lib.styles.find(s=>s.id===id)?.name||personal.styles.find(s=>s.id===id)?.name||id).join(' × ')||'Created from scratch';
  $('workspaceCount').textContent=(work.positive.length+work.negative.length)+' elements';
+ $('exportCard').disabled=$('sendImage').disabled=!work.positive.length;$('cardContext').textContent=activeCard?'Card open · other sections retained on Export Card. Send to Image uses manual Card import.':'Export Card saves the native Style. Send to Image uses manual Card import.';
  for(const side of sides){const zone=$(side);zone.replaceChildren();$(side==='positive'?'posCount':'negCount').textContent=work[side].length+' tags';for(const id of work[side]){const t=tagMap.get(id);if(!t)continue;const chip=el('div',undefined,'chip');chip.draggable=true;chip.addEventListener('dragstart',e=>startDrag(e,id,side));chip.addEventListener('dragend',()=>{drag=null});chip.append(el('span',t.label));const move=button('⇄',()=>add(id,side==='positive'?'negative':'positive',side));move.title='Move to other field';move.setAttribute('aria-label','Move '+t.label);const rem=button('×',()=>{work=removeTag(work,id,side);renderWorkspace()});rem.title='Remove';rem.setAttribute('aria-label','Remove '+t.label);chip.append(move,rem);zone.append(chip)}if(!work[side].length)zone.append(el('span','Drop tags here, or add from the Tag Pool.','muted'))}
  const overlap=work.positive.filter(id=>work.negative.includes(id));$('conflict').hidden=!overlap.length;$('conflict').textContent=overlap.length?'Present in both fields: '+overlap.map(id=>tagMap.get(id)?.label).join(', ')+'. No automatic correction.':'';
  const legacyCount=unique([...work.positive,...work.negative]).filter(id=>tagMap.get(id)?.scope==='legacy').length;$('scopeNote').hidden=!legacyCount;$('scopeNote').textContent=legacyCount?legacyCount+' legacy scene element(s) retained in this style. Output is unchanged unless you edit the selection.':'';
@@ -33,7 +34,28 @@ function renderOutput(){resetAI();const profile=lib.profiles.find(p=>p.id===$('p
 function customTag(label,category){const found=[...tagMap.values()].find(t=>normalize(t.label)===normalize(label)&&t.category===category);if(found)return found.id;const id='custom_'+slug(label).slice(0,90)+'_'+crypto.randomUUID().replace(/-/g,'');const t={id,label,category,aliases:[],custom:true};personal.tags.push(t);tagMap.set(id,t);return id;}
 async function copy(id){try{await navigator.clipboard.writeText($(id).value);notice('Copied.')}catch{ $(id).focus();$(id).select();notice('Select and copy the prompt manually.');}}
 function download(){const data=exportStyle(work,tagMap);const a=el('a');const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=url;a.download=slug(work.name)+'.endy-style.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notice('Exported draft v1 (not final ENDY Card Protocol).');}
-async function importFile(file){if(!file)return;if(file.size>5*1024*1024)throw Error('File exceeds 5 MB');const data=JSON.parse(await file.text());const defs=validateImport(data);const remap=new Map();for(const [id,t] of defs){const category=lib.categories.some(c=>c.id===t.category)?t.category:'other';const existing=tagMap.get(id);remap.set(id,sameImportedTag(existing,t,category)?id:customTag(t.label,category));}work={name:data.style.name,positive:unique(data.style.positive.map(id=>remap.get(id))),negative:unique(data.style.negative.map(id=>remap.get(id))),derivedFrom:Array.isArray(data.style.derivedFrom)?data.style.derivedFrom.filter(x=>typeof x==='string').slice(0,100):[]};resetTo=clone(work);$('styleName').value=work.name;persist();renderWorkspace();notice('Draft imported. Save as personal to add it to your library.');}
+async function importFile(file){
+ if(!file)return;if(file.size>20*1024*1024)throw Error('File exceeds 20 MiB');
+ const data=JSON.parse(await file.text());const isCard=!!data?.protocolVersion;const draft=isCard?styleCardDraft(data):data;
+ const defs=validateImport(draft);
+ if(activeCard&&!confirm('Replace the currently opened Card context? Export it first if you need to keep its other sections.'))return;
+ const remap=new Map();
+ for(const [id,t] of defs){
+  const category=lib.categories.some(c=>c.id===t.category)?t.category:'other';const existing=tagMap.get(id);
+  if(sameImportedTag(existing,t,category)){remap.set(id,id);continue;}
+  if(!existing&&id.startsWith('custom_')){const saved={id,label:t.label,category,aliases:[],custom:true};personal.tags.push(saved);tagMap.set(id,saved);remap.set(id,id);continue;}
+  remap.set(id,customTag(t.label,category));
+ }
+ work={name:draft.style.name,positive:unique(draft.style.positive.map(id=>remap.get(id))),negative:unique(draft.style.negative.map(id=>remap.get(id))),derivedFrom:Array.isArray(draft.style.derivedFrom)?draft.style.derivedFrom.filter(x=>typeof x==='string').slice(0,100):[]};
+ activeCard=isCard?clone(data):null;resetTo=clone(work);$('styleName').value=work.name;
+ if(isCard){const settings=data.style.editorSettings;if(lib.profiles.some(p=>p.id===settings?.profile))$('profile').value=settings.profile;$('convert').checked=settings?.convert===true;}
+ const saved=persist();renderWorkspace();notice((isCard?'Style Card opened. Other Card sections will be preserved on export.':'Draft imported. Save as personal to add it to your library.')+(saved?'':' Local save failed; export your work.'));
+}
+function currentStyleCard(){return makeStyleCard(work,tagMap,lib.profiles,matched,legacyMap,{profile:$('profile').value,convert:$('convert').checked},activeCard);}
+function downloadStyleCard(data){const a=el('a');const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});if(blob.size>20*1024*1024)throw Error('Card exceeds Image import limit (20 MiB)');const url=URL.createObjectURL(blob);a.href=url;a.download=slug(work.name)+'.endy.json';document.body.append(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}}
+function exportCard(){try{const card=currentStyleCard();downloadStyleCard(card);notice('ENDY Card export requested. '+(activeCard?'Other Card sections preserved.':'Style section ready to load in Image.'));}catch(e){notice('Card export failed: '+e.message);}}
+function sendToImage(){try{const card=projectStyleCard(currentStyleCard());downloadStyleCard(card);window.open('https://perchance.org/endy-image','_blank','noopener,noreferrer');notice('Style Card export requested. In Image, load the downloaded .endy.json in the Style slot. Direct transfer is not connected. If the tab did not open, use the Image shortcut.');}catch(e){notice('Send to Image failed: '+e.message);}}
+
 
 function backupLibrary(){const data={format:'ENDY Style personal library',version:1,styles:personal.styles,tags:personal.tags};const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=el('a');a.href=url;a.download='endy-style-personal-library.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notice('Personal library backup exported.');}
 async function restoreLibrary(file){if(!file)return;if(file.size>20*1024*1024)throw Error('Library backup exceeds 20 MB');const data=JSON.parse(await file.text());const next=mergePersonalLibrary(personal,data,lib.tags,lib.styles,lib.categories);if(!confirm('Merge this backup into your personal library? Existing different IDs will be retained.'))return;writePersonal(next);personal=next;refreshTagMap();renderLibrary();renderWorkspace();notice('Personal library restored.');}
@@ -50,11 +72,11 @@ function wire(){$('backupLibrary').onclick=backupLibrary;$('restoreLibrary').onc
  $('replace').onclick=()=>{mix=false;press('replace',true);press('merge',false)};$('merge').onclick=()=>{mix=true;press('replace',false);press('merge',true)};
  $('allTags').onclick=()=>{onlyCustom=false;limit=100;press('allTags',true);press('customTags',false);renderTags()};$('customTags').onclick=()=>{onlyCustom=true;limit=100;press('allTags',false);press('customTags',true);renderTags()};
  $('addPositive').onclick=()=>{addSide='positive';press('addPositive',true);press('addNegative',false)};$('addNegative').onclick=()=>{addSide='negative';press('addPositive',false);press('addNegative',true)};
- $('more').onclick=()=>{limit+=100;renderTags()};$('new').onclick=()=>{work=emptyStyle();resetTo=clone(work);$('styleName').value=work.name;notice('New working style.');renderWorkspace()};$('reset').onclick=()=>{work=clone(resetTo);$('styleName').value=work.name;renderWorkspace()};
+ $('more').onclick=()=>{limit+=100;renderTags()};$('new').onclick=()=>{if(activeCard&&!confirm('Start a new independent Style? Export the open Card first to keep its context.'))return;activeCard=null;work=emptyStyle();resetTo=clone(work);$('styleName').value=work.name;notice('New working style.');renderWorkspace()};$('reset').onclick=()=>{work=clone(resetTo);$('styleName').value=work.name;renderWorkspace()};
  $('clearPos').onclick=()=>{work.positive=[];renderWorkspace()};$('clearNeg').onclick=()=>{work.negative=[];renderWorkspace()};
  $('customForm').onsubmit=e=>{e.preventDefault();const label=$('customText').value.trim();if(!label)return;const id=customTag(label,$('customCategory').value);$('customText').value='';add(id,addSide);persist()};
  $('save').onclick=()=>{if(!work.name.trim()||!sides.some(k=>work[k].length)){notice('Enter a name and at least one tag.');return}const s={...clone(work),name:work.name.trim(),id:'custom_'+slug(work.name).slice(0,90)+'_'+crypto.randomUUID().replace(/-/g,''),familyIds:matched?.familyIds||unique(work.derivedFrom.flatMap(id=>lib.styles.find(x=>x.id===id)?.familyIds||[]))};personal.styles.push(s);if(persist())notice('Saved to Personal Library.');$('personal').click()};
- $('profile').onchange=renderOutput;$('convert').onchange=renderOutput;$('copyPos').onclick=()=>copy('outPos');$('copyNeg').onclick=()=>copy('outNeg');$('export').onclick=download;$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{await importFile($('file').files[0])}catch(e){notice('Import failed: '+e.message)}finally{$('file').value=''}};
+ $('profile').onchange=renderOutput;$('convert').onchange=renderOutput;$('copyPos').onclick=()=>copy('outPos');$('copyNeg').onclick=()=>copy('outNeg');$('export').onclick=download;$('exportCard').onclick=exportCard;$('sendImage').onclick=sendToImage;$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{await importFile($('file').files[0])}catch(e){notice('Import failed: '+e.message)}finally{$('file').value=''}};
  $('visualMode').onclick=()=>setPoolMode('visual');$('textMode').onclick=()=>setPoolMode('text');
  $('theme').onclick=()=>document.documentElement.classList.toggle('light');
 }
